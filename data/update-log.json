@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-11-28T23:37:44.602352+00:00",
+      "kind": "match-retry",
+      "outcome": "no-change",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Inter Kashi vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194668"
+        },
+        {
+          "label": "Chennaiyin FC vs Mumbai City FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194671"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-11-28T22:28:58.723196+00:00",
       "kind": "post-match-late",
       "outcome": "no-change",
@@ -6142,22 +6158,6 @@
         {
           "label": "Latest successful source-check workflow",
           "url": "https://github.com/ibasilbinu/fotweb-by-basil/actions/runs/41808130417"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-04T13:50:14.207228+00:00",
-      "kind": "lineup-late",
-      "outcome": "no-change",
-      "summary": "No 19:30 fixture is scheduled today. 1 recent match centre checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors. Official YouTube Live listing verified through browser fallback after the importer TLS check failed; five upcoming English streams remain unchanged.",
-      "links": [
-        {
-          "label": "Inter Kashi vs FC Goa",
-          "url": "https://www.indiansuperleague.com/matchcentre/194656"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
     }
