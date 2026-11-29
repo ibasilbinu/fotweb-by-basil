@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-11-29T02:04:13.528885+00:00",
+      "kind": "hourly",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 36 errors. YouTube xwF77FCduk4: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube POSwbb7cqEE: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 76Xm55SAFj4: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Inter Kashi vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194668"
+        },
+        {
+          "label": "Chennaiyin FC vs Mumbai City FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194671"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-11-28T23:37:44.602352+00:00",
       "kind": "match-retry",
       "outcome": "no-change",
@@ -6142,22 +6166,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-04T16:13:16Z",
-      "kind": "post-match-late",
-      "outcome": "no-change",
-      "summary": "No 19:30 IST fixture was scheduled for 4 November 2026, so no final result was due. The official 2026–27 fixture page and FotWeb schedule snapshot agree.",
-      "links": [
-        {
-          "label": "Official ISL fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Latest successful source-check workflow",
-          "url": "https://github.com/ibasilbinu/fotweb-by-basil/actions/runs/41808130417"
         }
       ]
     }
