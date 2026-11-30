@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-11-30T00:48:44.093186+00:00",
+      "kind": "match-retry",
+      "outcome": "no-change",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Inter Kashi vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194668"
+        },
+        {
+          "label": "Chennaiyin FC vs Mumbai City FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194671"
+        },
+        {
+          "label": "FC Goa vs Kerala Blasters FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194669"
+        },
+        {
+          "label": "East Bengal FC vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194670"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-11-29T22:39:26.833249+00:00",
       "kind": "post-match-late",
       "outcome": "no-change",
@@ -6270,22 +6294,6 @@
       "kind": "hourly",
       "outcome": "no-change",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-05T02:34:59.930788+00:00",
-      "kind": "morning",
-      "outcome": "no-change",
-      "summary": "Official fixture discovery and YouTube Live listing checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors. Browser fallback recovered the importer TLS failure; five upcoming English streams remain unchanged, including both 5 November fixtures.",
       "links": [
         {
           "label": "Official ISL fixture discovery",
