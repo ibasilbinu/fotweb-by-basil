@@ -3,6 +3,34 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-11-30T23:58:25.671030+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 1. Phase: later-phases. 0 pending; 39 errors. YouTube 5axKMopyqOw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Dz8xmnFSQJs: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube mqe2MK5Flw0: Public metada",
+      "links": [
+        {
+          "label": "Chennaiyin FC vs Mumbai City FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194671"
+        },
+        {
+          "label": "FC Goa vs Kerala Blasters FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194669"
+        },
+        {
+          "label": "East Bengal FC vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194670"
+        },
+        {
+          "label": "NorthEast United FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194672"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-11-30T23:17:38.235871+00:00",
       "kind": "match-retry",
       "outcome": "updated",
@@ -6334,26 +6362,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-05T13:42:03Z",
-      "kind": "post-match-early",
-      "outcome": "no-change",
-      "summary": "Churchill Brothers 0–2 NorthEast United FC, FT, was independently verified from the official ISL match centre and was already published by the concurrent lineup-late check. Football-data updates: 0; pending 0; errors 0.",
-      "links": [
-        {
-          "label": "Churchill Brothers vs NorthEast United FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194657"
-        },
-        {
-          "label": "Verified data publication",
-          "url": "https://github.com/ibasilbinu/fotweb-by-basil/commit/fe526799b99530d224c5b310c5dd58ab6131de82"
-        },
-        {
-          "label": "Latest successful source-check workflow",
-          "url": "https://github.com/ibasilbinu/fotweb-by-basil/actions/runs/42004201429"
         }
       ]
     }
