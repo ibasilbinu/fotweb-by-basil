@@ -3,6 +3,34 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-01T04:05:56.144535+00:00",
+      "kind": "lineup-late",
+      "outcome": "partial",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 38 errors. YouTube 5axKMopyqOw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Dz8xmnFSQJs: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube mqe2MK5Flw0: Public metada",
+      "links": [
+        {
+          "label": "Chennaiyin FC vs Mumbai City FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194671"
+        },
+        {
+          "label": "FC Goa vs Kerala Blasters FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194669"
+        },
+        {
+          "label": "East Bengal FC vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194670"
+        },
+        {
+          "label": "NorthEast United FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194672"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-01T02:02:16.578181+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6354,22 +6382,6 @@
         {
           "label": "Churchill Brothers vs NorthEast United FC",
           "url": "https://www.indiansuperleague.com/matchcentre/194657"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-05T16:17:56Z",
-      "kind": "post-match-late",
-      "outcome": "updated",
-      "summary": "Mohun Bagan Super Giant 3–2 Odisha FC, FT, confirmed by the official ISL match centre and published immediately. Updates: results 1; pending 0; errors 0. Existing confirmed lineups were preserved; optional enrichment remains for later checks.",
-      "links": [
-        {
-          "label": "Mohun Bagan Super Giant vs Odisha FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194658"
-        },
-        {
-          "label": "Latest source-check workflow",
-          "url": "https://github.com/ibasilbinu/fotweb-by-basil/actions/runs/42055101104"
         }
       ]
     }
