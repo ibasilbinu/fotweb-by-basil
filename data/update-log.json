@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-01T06:47:06.271136+00:00",
+      "kind": "post-match-late",
+      "outcome": "no-change",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Chennaiyin FC vs Mumbai City FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194671"
+        },
+        {
+          "label": "FC Goa vs Kerala Blasters FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194669"
+        },
+        {
+          "label": "East Bengal FC vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194670"
+        },
+        {
+          "label": "NorthEast United FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194672"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-01T04:12:49.763290+00:00",
       "kind": "post-match-early",
       "outcome": "no-change",
@@ -6366,26 +6390,6 @@
         {
           "label": "Mohun Bagan Super Giant vs Odisha FC",
           "url": "https://www.indiansuperleague.com/matchcentre/194658"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-05T18:36:00.336485+00:00",
-      "kind": "lineup-early",
-      "outcome": "updated",
-      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 1. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Mohun Bagan Super Giant vs Odisha FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194658"
-        },
-        {
-          "label": "Churchill Brothers vs NorthEast United FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194657"
         },
         {
           "label": "Official ISL YouTube Live listing",
