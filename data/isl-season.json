@@ -6381,7 +6381,16 @@
       "phase": "league",
       "label": "Match 40",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/zaCl5zbZmfc",
+        "title": "LIVE: Odisha FC vs Bengaluru FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-01T19:15:19.019644+00:00",
+        "languageEvidence": "official-default-unlabelled"
+      }
     },
     {
       "id": "194674",
@@ -6393,7 +6402,16 @@
       "phase": "league",
       "label": "Match 41",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/rU8gyfRF1ig",
+        "title": "LIVE: East Bengal FC vs Punjab FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-01T19:15:19.019644+00:00",
+        "languageEvidence": "official-default-unlabelled"
+      }
     },
     {
       "id": "194675",
@@ -6405,7 +6423,16 @@
       "phase": "league",
       "label": "Match 42",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/sZXF1bHiSnY",
+        "title": "LIVE: FC Goa vs Mumbai City FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-01T19:15:19.019644+00:00",
+        "languageEvidence": "official-default-unlabelled"
+      }
     },
     {
       "id": "194676",
@@ -6417,7 +6444,16 @@
       "phase": "league",
       "label": "Match 43",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/ybWT1gaPtJw",
+        "title": "LIVE: Inter Kashi FC vs Mohun Bagan Super Giant | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-01T19:15:19.019644+00:00",
+        "languageEvidence": "official-default-unlabelled"
+      }
     },
     {
       "id": "194677",
@@ -6429,7 +6465,16 @@
       "phase": "league",
       "label": "Match 44",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/dQ6H61GRvTI",
+        "title": "LIVE: Kerala Blasters FC vs Churchill Brothers SC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-01T19:15:19.019644+00:00",
+        "languageEvidence": "official-default-unlabelled"
+      }
     },
     {
       "id": "194678",
@@ -6441,7 +6486,16 @@
       "phase": "league",
       "label": "Match 45",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/PijlGBF_zV4",
+        "title": "LIVE: NorthEast United FC vs Chennaiyin FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-01T19:15:19.019644+00:00",
+        "languageEvidence": "official-default-unlabelled"
+      }
     },
     {
       "id": "194679",
