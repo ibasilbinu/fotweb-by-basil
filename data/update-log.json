@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-02T11:57:01.099088+00:00",
+      "kind": "lineup-late",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 28 errors. YouTube 5axKMopyqOw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Dz8xmnFSQJs: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube mqe2MK5Flw0: Public metada",
+      "links": [
+        {
+          "label": "East Bengal FC vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194670"
+        },
+        {
+          "label": "NorthEast United FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194672"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-02T08:35:32.842489+00:00",
       "kind": "lineup-early",
       "outcome": "partial",
@@ -6402,22 +6422,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-05T23:15:01.482176+00:00",
-      "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Churchill Brothers vs NorthEast United FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194657"
-        },
-        {
-          "label": "Mohun Bagan Super Giant vs Odisha FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194658"
         }
       ]
     }
