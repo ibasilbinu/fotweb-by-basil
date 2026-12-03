@@ -3,6 +3,18 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-03T12:28:00.823844+00:00",
+      "kind": "match-retry",
+      "outcome": "no-change",
+      "summary": "1 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "NorthEast United FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194672"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-03T00:45:31.103956+00:00",
       "kind": "morning",
       "outcome": "no-change",
@@ -6367,26 +6379,6 @@
           "label": "FC Goa vs Bengaluru FC",
           "url": "https://www.indiansuperleague.com/matchcentre/194659"
         },
-        {
-          "label": "Churchill Brothers vs NorthEast United FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194657"
-        },
-        {
-          "label": "Mohun Bagan Super Giant vs Odisha FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194658"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-06T11:06:27.538097+00:00",
-      "kind": "lineup-early",
-      "outcome": "no-change",
-      "summary": "No 17:00 fixture is scheduled today. 2 recent match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
         {
           "label": "Churchill Brothers vs NorthEast United FC",
           "url": "https://www.indiansuperleague.com/matchcentre/194657"
