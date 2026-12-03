@@ -3,6 +3,13 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-03T16:04:42.986074+00:00",
+      "kind": "post-match-early",
+      "outcome": "no-change",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": []
+    },
+    {
       "checkedAt": "2026-12-03T16:01:04.177159+00:00",
       "kind": "lineup-late",
       "outcome": "partial",
@@ -6358,22 +6365,6 @@
         {
           "label": "Mohun Bagan Super Giant vs Odisha FC",
           "url": "https://www.indiansuperleague.com/matchcentre/194658"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-06T16:20:16Z",
-      "kind": "post-match-late",
-      "outcome": "updated",
-      "summary": "FC Goa 1–2 Bengaluru FC, FT, confirmed by the official ISL match centre and published immediately. Updates: results 1; pending 0; errors 0. Existing confirmed lineups were preserved; optional enrichment remains for later checks.",
-      "links": [
-        {
-          "label": "FC Goa vs Bengaluru FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194659"
-        },
-        {
-          "label": "Latest successful source-check workflow",
-          "url": "https://github.com/ibasilbinu/fotweb-by-basil/actions/runs/42205870844"
         }
       ]
     }
