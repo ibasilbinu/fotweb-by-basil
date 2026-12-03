@@ -3,6 +3,18 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-03T16:01:04.177159+00:00",
+      "kind": "lineup-late",
+      "outcome": "partial",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 28 errors. YouTube 5axKMopyqOw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Dz8xmnFSQJs: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube mqe2MK5Flw0: Public metada",
+      "links": [
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-03T13:11:26.580584+00:00",
       "kind": "lineup-early",
       "outcome": "partial",
@@ -6355,26 +6367,6 @@
       "outcome": "updated",
       "summary": "FC Goa 1–2 Bengaluru FC, FT, confirmed by the official ISL match centre and published immediately. Updates: results 1; pending 0; errors 0. Existing confirmed lineups were preserved; optional enrichment remains for later checks.",
       "links": [
-        {
-          "label": "FC Goa vs Bengaluru FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194659"
-        },
-        {
-          "label": "Latest successful source-check workflow",
-          "url": "https://github.com/ibasilbinu/fotweb-by-basil/actions/runs/42205870844"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-06T13:45:18Z",
-      "kind": "post-match-early",
-      "outcome": "no-change",
-      "summary": "No 17:00 IST fixture was scheduled for 6 November 2026, so no final result was due. The official fixture page and FotWeb snapshot agree; FC Goa vs Bengaluru FC is the 19:30 fixture and remains covered by the later check.",
-      "links": [
-        {
-          "label": "Official ISL fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
         {
           "label": "FC Goa vs Bengaluru FC",
           "url": "https://www.indiansuperleague.com/matchcentre/194659"
