@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-04T03:25:49.602877+00:00",
+      "kind": "morning",
+      "outcome": "partial",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 34 errors. YouTube PijlGBF_zV4: ERROR: [youtube] PijlGBF_zV4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem; YouTube dQ6H61GRvTI: ERROR: [youtube] dQ6H61GRvTI: Failed to extract any pl",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-03T18:09:42.041020+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6312,34 +6328,6 @@
         {
           "label": "FC Goa vs Bengaluru FC",
           "url": "https://www.indiansuperleague.com/matchcentre/194659"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-06T17:57:31.814205+00:00",
-      "kind": "hourly",
-      "outcome": "no-change",
-      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "FC Goa vs Bengaluru FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194659"
-        },
-        {
-          "label": "Churchill Brothers vs NorthEast United FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194657"
-        },
-        {
-          "label": "Mohun Bagan Super Giant vs Odisha FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194658"
         },
         {
           "label": "Official ISL YouTube Live listing",
