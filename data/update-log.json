@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-04T18:55:14.534833+00:00",
+      "kind": "match-retry",
+      "outcome": "updated",
+      "summary": "2 match centres checked; updates: fixtures 0, results 2, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "East Bengal FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194674"
+        },
+        {
+          "label": "Odisha FC vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194673"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-04T09:41:19.101011+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6277,26 +6293,6 @@
     {
       "checkedAt": "2026-11-06T22:12:22.839917+00:00",
       "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Churchill Brothers vs NorthEast United FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194657"
-        },
-        {
-          "label": "Mohun Bagan Super Giant vs Odisha FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194658"
-        },
-        {
-          "label": "FC Goa vs Bengaluru FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194659"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-06T21:27:59.962561+00:00",
-      "kind": "post-match-late",
       "outcome": "no-change",
       "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
       "links": [
