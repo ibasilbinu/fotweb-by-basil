@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-04T19:39:21.968670+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 30 errors. YouTube rU8gyfRF1ig: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube zaCl5zbZmfc: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 5axKMopyqOw: Public metada",
+      "links": [
+        {
+          "label": "East Bengal FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194674"
+        },
+        {
+          "label": "Odisha FC vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194673"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-04T19:03:45.824449+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6263,34 +6283,6 @@
       "kind": "morning",
       "outcome": "no-change",
       "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Churchill Brothers vs NorthEast United FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194657"
-        },
-        {
-          "label": "Mohun Bagan Super Giant vs Odisha FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194658"
-        },
-        {
-          "label": "FC Goa vs Bengaluru FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194659"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-06T23:07:55.362357+00:00",
-      "kind": "hourly",
-      "outcome": "partial",
-      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 2 errors. YouTube TXFuTctMNss: Scheduled stream start is not available yet; YouTube iQEyDUAbJUA: Scheduled stream start is not available yet",
       "links": [
         {
           "label": "Official ISL fixture discovery",
