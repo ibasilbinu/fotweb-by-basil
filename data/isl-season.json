@@ -6424,12 +6424,207 @@
       "officialStage": "league",
       "broadcast": {
         "url": "https://www.youtube.com/live/sZXF1bHiSnY",
-        "title": "LIVE: FC Goa vs Mumbai City FC | MG ISL 2026-27",
+        "title": "LIVE (English): FC Goa vs Mumbai City FC | MG ISL 2026-27",
         "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
         "language": "English",
         "status": "scheduled",
-        "verifiedAt": "2026-12-01T19:15:19.019644+00:00",
-        "languageEvidence": "official-default-unlabelled"
+        "verifiedAt": "2026-12-05T10:41:25.130925+00:00"
+      },
+      "lineups": {
+        "home": {
+          "starters": [
+            {
+              "name": "Sandesh Jhingan",
+              "number": 3
+            },
+            {
+              "name": "Alexander Vallejo Minguez",
+              "number": 5
+            },
+            {
+              "name": "Christian Borrego Isabel",
+              "number": 9
+            },
+            {
+              "name": "Pedro Alejandro Zalaya Galardon",
+              "number": 15
+            },
+            {
+              "name": "Isak Vanlalruatfela",
+              "number": 19
+            },
+            {
+              "name": "Prachit Gaonkar",
+              "number": 22
+            },
+            {
+              "name": "Sitroy Carvalho",
+              "number": 41
+            },
+            {
+              "name": "Muhammed Nemil Valiyattil",
+              "number": 44
+            },
+            {
+              "name": "Bob Jackson Raj",
+              "number": 45
+            },
+            {
+              "name": "Konsam Akash Singh",
+              "number": 48
+            },
+            {
+              "name": "KC Malsawmsanga",
+              "number": 77
+            }
+          ],
+          "formation": "4-4-2",
+          "substitutes": [
+            {
+              "name": "Jorge Ortiz Mendoza",
+              "number": 7,
+              "position": "Forward"
+            },
+            {
+              "name": "Haobam Tomba Singh",
+              "number": 8,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Saveme Tariang",
+              "number": 25,
+              "position": "Defender"
+            },
+            {
+              "name": "Nim Dorjee Tamang",
+              "number": 29,
+              "position": "Defender"
+            },
+            {
+              "name": "Lionel Daryl Rymmei",
+              "number": 33,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Ronney Willson Kharbudon",
+              "number": 35,
+              "position": "Defender"
+            },
+            {
+              "name": "Haodamlian Vaiphei",
+              "number": 40,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Vellington Marcos Fernandes",
+              "number": 46,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Shawn Franxer Fernandes",
+              "number": 86,
+              "position": "Midfielder"
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "name": "Farukh Haji Kasam Choudhary",
+              "number": 7
+            },
+            {
+              "name": "Sergio Llamas Pardo",
+              "number": 8
+            },
+            {
+              "name": "Brandon Fernandes",
+              "number": 10
+            },
+            {
+              "name": "Bawitlung Lalnuntluanga",
+              "number": 14
+            },
+            {
+              "name": "Bijay Chhetri",
+              "number": 17
+            },
+            {
+              "name": "Nathan Asher Rodrigues",
+              "number": 27
+            },
+            {
+              "name": "Akash Mishra",
+              "number": 31
+            },
+            {
+              "name": "Sahil Panwar",
+              "number": 36
+            },
+            {
+              "name": "Zothanpuia",
+              "number": 45
+            },
+            {
+              "name": "Ashish Sibi",
+              "number": 89
+            },
+            {
+              "name": "Luka Majcen",
+              "number": 99
+            }
+          ],
+          "formation": "4-4-2",
+          "substitutes": [
+            {
+              "name": "Dhruv Alva",
+              "number": 2,
+              "position": "Defender"
+            },
+            {
+              "name": "Hmingthanmawia Ralte",
+              "number": 3,
+              "position": "Defender"
+            },
+            {
+              "name": "Wilmar Jordan Gil",
+              "number": 9,
+              "position": "Forward"
+            },
+            {
+              "name": "Hadrian Benavenuto dos Santos",
+              "number": 11,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Hridaya Jain",
+              "number": 19,
+              "position": "Forward"
+            },
+            {
+              "name": "Muhammed Ajsal",
+              "number": 22,
+              "position": "Forward"
+            },
+            {
+              "name": "Rehenesh Thumbirumbu Paramba",
+              "number": 23,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Aadil Sheikh",
+              "number": 39,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Noufal P.N",
+              "number": 92,
+              "position": "Forward"
+            }
+          ]
+        },
+        "sourceUrl": "https://www.indiansuperleague.com/matchcentre/194675",
+        "verifiedAt": "2026-12-05T10:41:25.130925+00:00"
       }
     },
     {
@@ -6445,12 +6640,11 @@
       "officialStage": "league",
       "broadcast": {
         "url": "https://www.youtube.com/live/ybWT1gaPtJw",
-        "title": "LIVE: Inter Kashi FC vs Mohun Bagan Super Giant | MG ISL 2026-27",
+        "title": "LIVE (English): Inter Kashi FC vs Mohun Bagan Super Giant | MG ISL 2026-27",
         "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
         "language": "English",
         "status": "scheduled",
-        "verifiedAt": "2026-12-01T19:15:19.019644+00:00",
-        "languageEvidence": "official-default-unlabelled"
+        "verifiedAt": "2026-12-05T10:41:25.130925+00:00"
       }
     },
     {
@@ -6466,12 +6660,11 @@
       "officialStage": "league",
       "broadcast": {
         "url": "https://www.youtube.com/live/dQ6H61GRvTI",
-        "title": "LIVE: Kerala Blasters FC vs Churchill Brothers SC | MG ISL 2026-27",
+        "title": "LIVE(English): Kerala Blasters FC vs Churchill Brothers SC | MG ISL 2026-27",
         "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
         "language": "English",
         "status": "scheduled",
-        "verifiedAt": "2026-12-01T19:15:19.019644+00:00",
-        "languageEvidence": "official-default-unlabelled"
+        "verifiedAt": "2026-12-05T10:41:25.130925+00:00"
       }
     },
     {
@@ -6487,12 +6680,11 @@
       "officialStage": "league",
       "broadcast": {
         "url": "https://www.youtube.com/live/PijlGBF_zV4",
-        "title": "LIVE: NorthEast United FC vs Chennaiyin FC | MG ISL 2026-27",
+        "title": "LIVE (English): NorthEast United FC vs Chennaiyin FC | MG ISL 2026-27",
         "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
         "language": "English",
         "status": "scheduled",
-        "verifiedAt": "2026-12-01T19:15:19.019644+00:00",
-        "languageEvidence": "official-default-unlabelled"
+        "verifiedAt": "2026-12-05T10:41:25.130925+00:00"
       }
     },
     {

@@ -85,11 +85,11 @@
   "phaseOneLastKickoff": "2027-01-17T19:30+05:30",
   "sources": {
     "fixtures": {
-      "checkedAt": "2026-12-05T01:47:39.294002+00:00",
+      "checkedAt": "2026-12-05T10:41:25.130925+00:00",
       "outcome": "ok"
     },
     "streams": {
-      "checkedAt": "2026-12-05T01:47:39.294002+00:00",
+      "checkedAt": "2026-12-05T10:41:25.130925+00:00",
       "outcome": "partial"
     }
   },
@@ -134,53 +134,50 @@
     "194669": "2026-12-02T08:35:14.535773+00:00",
     "194670": "2026-12-02T13:50:18.511633+00:00",
     "194672": "2026-12-03T13:11:09.380579+00:00",
-    "194674": "2026-12-05T01:47:39.294002+00:00",
-    "194673": "2026-12-05T01:47:39.294002+00:00"
+    "194674": "2026-12-05T10:41:25.130925+00:00",
+    "194673": "2026-12-05T10:41:25.130925+00:00",
+    "194675": "2026-12-05T10:41:25.130925+00:00"
   },
   "lastCheck": {
-    "checkedAt": "2026-12-05T01:47:39.294002+00:00",
+    "checkedAt": "2026-12-05T10:41:25.130925+00:00",
     "kind": "hourly",
     "failures": [
-      "YouTube PijlGBF_zV4: Scheduled stream start is not available yet",
-      "YouTube dQ6H61GRvTI: Scheduled stream start is not available yet",
-      "YouTube ybWT1gaPtJw: Scheduled stream start is not available yet",
-      "YouTube sZXF1bHiSnY: Scheduled stream start is not available yet",
-      "YouTube rU8gyfRF1ig: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube zaCl5zbZmfc: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube 5axKMopyqOw: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube Dz8xmnFSQJs: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube mqe2MK5Flw0: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube xwF77FCduk4: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube POSwbb7cqEE: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube 76Xm55SAFj4: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube WCpIrGN_dxs: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube KDvN0-x_IeM: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube oUfIZcRyKBw: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube QT3j7GEOoFk: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube xVLnRfZ2Mh0: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube TXFuTctMNss: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube iQEyDUAbJUA: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube Pk5JUphLm5o: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube b8JRpEc1BUc: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube tYRs4yoQGpo: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube k178PJ6DfII: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube gWexbVfNmFo: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube nZ8rESpcRTU: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube raS61rqsQQI: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube dNbGWuWcG5Y: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube Ay1gYmJoFMk: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube tN69WAzTwJI: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube FgVvdqYDmW4: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube tadc1bC4AGE: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube tTd6cg2yZ78: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube WSGHeZmbNds: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
-      "YouTube 0QesNY7MKkc: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity"
+      "YouTube rU8gyfRF1ig: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube zaCl5zbZmfc: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube 5axKMopyqOw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube Dz8xmnFSQJs: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube mqe2MK5Flw0: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube xwF77FCduk4: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube POSwbb7cqEE: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube 76Xm55SAFj4: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube WCpIrGN_dxs: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube KDvN0-x_IeM: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube oUfIZcRyKBw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube QT3j7GEOoFk: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube xVLnRfZ2Mh0: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube TXFuTctMNss: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube iQEyDUAbJUA: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube Pk5JUphLm5o: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube b8JRpEc1BUc: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube tYRs4yoQGpo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube k178PJ6DfII: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube gWexbVfNmFo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube nZ8rESpcRTU: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube raS61rqsQQI: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube dNbGWuWcG5Y: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube Ay1gYmJoFMk: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube tN69WAzTwJI: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube FgVvdqYDmW4: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube tadc1bC4AGE: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube tTd6cg2yZ78: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube WSGHeZmbNds: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube 0QesNY7MKkc: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity"
     ],
     "changes": {
       "fixtures": 0,
       "results": 0,
-      "lineups": 0,
-      "streams": 0
+      "lineups": 1,
+      "streams": 4
     }
   }
 }
