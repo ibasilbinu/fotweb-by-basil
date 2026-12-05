@@ -3,6 +3,34 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-05T19:09:37.854484+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 4. Phase: later-phases. 0 pending; 32 errors. YouTube ybWT1gaPtJw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube sZXF1bHiSnY: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube rU8gyfRF1ig: Public metada",
+      "links": [
+        {
+          "label": "Inter Kashi vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194676"
+        },
+        {
+          "label": "Odisha FC vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194673"
+        },
+        {
+          "label": "East Bengal FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194674"
+        },
+        {
+          "label": "FC Goa vs Mumbai City FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194675"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-05T18:44:00.743918+00:00",
       "kind": "match-retry",
       "outcome": "updated",
@@ -6235,26 +6263,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-07T16:18:53.190Z",
-      "kind": "post-match-late",
-      "outcome": "no-change",
-      "summary": "Chennaiyin FC 5–3 East Bengal FC, FT, was published moments earlier by the successful official-source importer. Updates in this audit: results 0; pending 0; errors 0. The verified result, full lineups, statistics, events and player data were preserved.",
-      "links": [
-        {
-          "label": "Chennaiyin FC vs East Bengal FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194661"
-        },
-        {
-          "label": "Verified data publication commit",
-          "url": "https://github.com/ibasilbinu/fotweb-by-basil/commit/78c1041ba0e95f1a3153cdd423edd4782b806ccc"
-        },
-        {
-          "label": "Successful post-match workflow",
-          "url": "https://github.com/ibasilbinu/fotweb-by-basil/actions/runs/42390563094"
         }
       ]
     }
