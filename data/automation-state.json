@@ -85,11 +85,11 @@
   "phaseOneLastKickoff": "2027-01-17T19:30+05:30",
   "sources": {
     "fixtures": {
-      "checkedAt": "2026-12-07T01:52:10.352706+00:00",
+      "checkedAt": "2026-12-07T11:32:37.228715+00:00",
       "outcome": "ok"
     },
     "streams": {
-      "checkedAt": "2026-12-07T01:52:10.352706+00:00",
+      "checkedAt": "2026-12-07T11:32:37.228715+00:00",
       "outcome": "partial"
     }
   },
@@ -134,15 +134,15 @@
     "194669": "2026-12-02T08:35:14.535773+00:00",
     "194670": "2026-12-02T13:50:18.511633+00:00",
     "194672": "2026-12-03T13:11:09.380579+00:00",
-    "194674": "2026-12-07T01:52:10.352706+00:00",
+    "194674": "2026-12-07T11:32:37.228715+00:00",
     "194673": "2026-12-07T01:52:10.352706+00:00",
-    "194675": "2026-12-07T01:52:10.352706+00:00",
-    "194676": "2026-12-07T01:52:10.352706+00:00",
-    "194677": "2026-12-07T01:52:10.352706+00:00",
-    "194678": "2026-12-07T01:52:10.352706+00:00"
+    "194675": "2026-12-07T11:32:37.228715+00:00",
+    "194676": "2026-12-07T11:32:37.228715+00:00",
+    "194677": "2026-12-07T11:32:37.228715+00:00",
+    "194678": "2026-12-07T11:32:37.228715+00:00"
   },
   "lastCheck": {
-    "checkedAt": "2026-12-07T01:52:10.352706+00:00",
+    "checkedAt": "2026-12-07T11:32:37.228715+00:00",
     "kind": "hourly",
     "failures": [
       "YouTube PijlGBF_zV4: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
@@ -173,18 +173,13 @@
       "YouTube raS61rqsQQI: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube dNbGWuWcG5Y: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube Ay1gYmJoFMk: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
-      "YouTube tN69WAzTwJI: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
-      "YouTube FgVvdqYDmW4: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
-      "YouTube tadc1bC4AGE: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
-      "YouTube tTd6cg2yZ78: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
-      "YouTube WSGHeZmbNds: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
-      "YouTube 0QesNY7MKkc: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity"
+      "YouTube tN69WAzTwJI: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity"
     ],
     "changes": {
       "fixtures": 0,
       "results": 0,
       "lineups": 0,
-      "streams": 0
+      "streams": 4
     }
   }
 }
