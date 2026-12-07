@@ -3,6 +3,42 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-07T11:49:50.470643+00:00",
+      "kind": "morning",
+      "outcome": "partial",
+      "summary": "5 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 29 errors. YouTube PijlGBF_zV4: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube dQ6H61GRvTI: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube ybWT1gaPtJw: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "East Bengal FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194674"
+        },
+        {
+          "label": "FC Goa vs Mumbai City FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194675"
+        },
+        {
+          "label": "Inter Kashi vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194676"
+        },
+        {
+          "label": "Kerala Blasters FC vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194677"
+        },
+        {
+          "label": "NorthEast United FC vs Chennaiyin FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194678"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-07T11:32:56.468850+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6283,26 +6319,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-08T16:36:15.009335+00:00",
-      "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "FC Goa vs Bengaluru FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194659"
-        },
-        {
-          "label": "Inter Kashi vs Sporting Club Delhi",
-          "url": "https://www.indiansuperleague.com/matchcentre/194660"
-        },
-        {
-          "label": "Chennaiyin FC vs East Bengal FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194661"
         }
       ]
     }
