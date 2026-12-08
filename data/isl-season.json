@@ -6777,7 +6777,15 @@
       "phase": "league",
       "label": "Match 50",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/wtxmWOcBcDo",
+        "title": "LIVE(English): Inter Kashi FC vs NorthEast United FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-08T13:13:09.529859+00:00"
+      }
     },
     {
       "id": "194684",
@@ -6789,7 +6797,15 @@
       "phase": "league",
       "label": "Match 51",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/BFg89hcudy4",
+        "title": "LIVE(English): Mumbai City FC vs East Bengal FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-08T13:13:09.529859+00:00"
+      }
     },
     {
       "id": "194685",
@@ -6801,7 +6817,15 @@
       "phase": "league",
       "label": "Match 52",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/qg-2RG0C8Ck",
+        "title": "LIVE(English): Churchill Brothers SC vs FC Goa | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-08T13:13:09.529859+00:00"
+      }
     },
     {
       "id": "194686",
