@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-08T21:52:53.248043+00:00",
+      "kind": "match-retry",
+      "outcome": "no-change",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Kerala Blasters FC vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194677"
+        },
+        {
+          "label": "NorthEast United FC vs Chennaiyin FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194678"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-08T13:29:03.277858+00:00",
       "kind": "morning",
       "outcome": "partial",
@@ -6293,34 +6309,6 @@
     {
       "checkedAt": "2026-11-09T09:57:59.443149+00:00",
       "kind": "morning",
-      "outcome": "no-change",
-      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "FC Goa vs Bengaluru FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194659"
-        },
-        {
-          "label": "Inter Kashi vs Sporting Club Delhi",
-          "url": "https://www.indiansuperleague.com/matchcentre/194660"
-        },
-        {
-          "label": "Chennaiyin FC vs East Bengal FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194661"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-09T06:26:33.569361+00:00",
-      "kind": "hourly",
       "outcome": "no-change",
       "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
       "links": [
