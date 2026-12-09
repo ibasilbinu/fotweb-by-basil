@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-09T15:08:53.526647+00:00",
+      "kind": "morning",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 1, lineups 1, streams 1. Phase: later-phases. 0 pending; 29 errors. YouTube Xf6exBSRGvw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube JTWVWk4gnXU: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube PijlGBF_zV4: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Mohun Bagan Super Giant vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194680"
+        },
+        {
+          "label": "Odisha FC vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194679"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-09T11:27:17.901300+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6307,22 +6331,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-10T02:33:44.403535+00:00",
-      "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Inter Kashi vs Sporting Club Delhi",
-          "url": "https://www.indiansuperleague.com/matchcentre/194660"
-        },
-        {
-          "label": "Chennaiyin FC vs East Bengal FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194661"
         }
       ]
     }

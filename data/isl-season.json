@@ -6700,11 +6700,11 @@
       "officialStage": "league",
       "broadcast": {
         "url": "https://www.youtube.com/live/JTWVWk4gnXU",
-        "title": "LIVE(English): Odisha FC vs FC Goa | MG ISL 2026-27",
+        "title": "FULL REPLAY (English): Odisha FC vs FC Goa (3-5) | MG ISL 2026-27",
         "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
         "language": "English",
-        "status": "scheduled",
-        "verifiedAt": "2026-12-07T11:32:37.228715+00:00"
+        "status": "ended",
+        "verifiedAt": "2026-12-09T15:08:33.032524+00:00"
       },
       "lineups": {
         "home": {
@@ -6921,6 +6921,202 @@
         "language": "English",
         "status": "scheduled",
         "verifiedAt": "2026-12-07T11:32:37.228715+00:00"
+      },
+      "lineups": {
+        "home": {
+          "starters": [
+            {
+              "name": "Vishal Kaith",
+              "number": 1
+            },
+            {
+              "name": "Rahul Shankar Bheke",
+              "number": 2
+            },
+            {
+              "name": "Mehtab Singh",
+              "number": 5
+            },
+            {
+              "name": "Anirudh Thapa",
+              "number": 6
+            },
+            {
+              "name": "Liston Colaco",
+              "number": 7
+            },
+            {
+              "name": "Lallianzuala Chhangte",
+              "number": 9
+            },
+            {
+              "name": "Subhasish Prodyut Bose",
+              "number": 15
+            },
+            {
+              "name": "Tekcham Abhishek Singh",
+              "number": 27
+            },
+            {
+              "name": "Jamie MacLaren",
+              "number": 29
+            },
+            {
+              "name": "Lalengmawia Ralte",
+              "number": 45
+            },
+            {
+              "name": "Dejan Drazic",
+              "number": 71
+            }
+          ],
+          "formation": "4-4-2",
+          "substitutes": [
+            {
+              "name": "Samir Zeljkovic",
+              "number": 8,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Manvir Singh",
+              "number": 11,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Kiyan Nassiri Giri",
+              "number": 17,
+              "position": "Forward"
+            },
+            {
+              "name": "Lee Harry Erwin",
+              "number": 19,
+              "position": "Forward"
+            },
+            {
+              "name": "Deepak Tangri",
+              "number": 22,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Syed Zahid Hussain Bukhari",
+              "number": 24,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Alex Saji",
+              "number": 40,
+              "position": "Defender"
+            },
+            {
+              "name": "Asish Rai",
+              "number": 44,
+              "position": "Defender"
+            },
+            {
+              "name": "Suhail Ahmad Bhat",
+              "number": 72,
+              "position": "Forward"
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "name": "Gurpreet Singh Sandhu",
+              "number": 1
+            },
+            {
+              "name": "Menno Robert Maria Koch",
+              "number": 3
+            },
+            {
+              "name": "Chinglensana Singh Konsham",
+              "number": 4
+            },
+            {
+              "name": "Manuel Ignacio Iriondo",
+              "number": 5
+            },
+            {
+              "name": "Sandro Anibal Embalo",
+              "number": 6
+            },
+            {
+              "name": "Borja Martinez Giner",
+              "number": 7
+            },
+            {
+              "name": "Ryan Dale Williams",
+              "number": 10
+            },
+            {
+              "name": "Soham Varshneya",
+              "number": 14
+            },
+            {
+              "name": "Muhammed Ashique Kuruniyan",
+              "number": 22
+            },
+            {
+              "name": "Fanai Lalremtluanga",
+              "number": 23
+            },
+            {
+              "name": "Chingambam Shivaldo Singh",
+              "number": 51
+            }
+          ],
+          "formation": "3-4-2-1",
+          "substitutes": [
+            {
+              "name": "Suresh Singh Wangjam",
+              "number": 8,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Mihailo Perovic",
+              "number": 9,
+              "position": "Forward"
+            },
+            {
+              "name": "Sunil Chhetri",
+              "number": 11,
+              "position": "Forward"
+            },
+            {
+              "name": "Haobam Ricky Meetei",
+              "number": 18,
+              "position": "Defender"
+            },
+            {
+              "name": "Nikhil Chandrashekar Poojary",
+              "number": 27,
+              "position": "Defender"
+            },
+            {
+              "name": "Lalthuammawia Ralte",
+              "number": 28,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Sahil Poonia",
+              "number": 30,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Vinith Venkatesh",
+              "number": 31,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Roshan Singh Naorem",
+              "number": 32,
+              "position": "Defender"
+            }
+          ]
+        },
+        "sourceUrl": "https://www.indiansuperleague.com/matchcentre/194680",
+        "verifiedAt": "2026-12-09T15:08:33.032524+00:00"
       }
     },
     {
