@@ -6705,6 +6705,202 @@
         "language": "English",
         "status": "scheduled",
         "verifiedAt": "2026-12-07T11:32:37.228715+00:00"
+      },
+      "lineups": {
+        "home": {
+          "starters": [
+            {
+              "name": "Lalthathanga Khawlhring",
+              "number": 7
+            },
+            {
+              "name": "Everton Nascimento de Mendonça",
+              "number": 8
+            },
+            {
+              "name": "Rahul Kannoly Praveen",
+              "number": 10
+            },
+            {
+              "name": "Saviour Gama",
+              "number": 13
+            },
+            {
+              "name": "Moirangthem Thoiba Singh",
+              "number": 24
+            },
+            {
+              "name": "Giorgi Aburjania",
+              "number": 29
+            },
+            {
+              "name": "Edwin Sydney Vanspaul Henry",
+              "number": 33
+            },
+            {
+              "name": "Vanlalzuidika Chhakchhuak",
+              "number": 34
+            },
+            {
+              "name": "Hrithik Tiwari",
+              "number": 55
+            },
+            {
+              "name": "Stephen Eze",
+              "number": 66
+            },
+            {
+              "name": "Mahmoud Eid",
+              "number": 93
+            }
+          ],
+          "formation": "4-3-3",
+          "substitutes": [
+            {
+              "name": "Saurabh Bhanwala",
+              "number": 6,
+              "position": "Defender"
+            },
+            {
+              "name": "Rahim Ali",
+              "number": 11,
+              "position": "Forward"
+            },
+            {
+              "name": "Suhair Vadakkepeedika",
+              "number": 15,
+              "position": "Forward"
+            },
+            {
+              "name": "Nandhakumar Sekar",
+              "number": 22,
+              "position": "Forward"
+            },
+            {
+              "name": "Jeremy Zohminghlua",
+              "number": 23,
+              "position": "Defender"
+            },
+            {
+              "name": "K Lalrinfela",
+              "number": 25,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Sachin A Suresh",
+              "number": 31,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Narendra Naik",
+              "number": 39,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Nihal Sudeesh",
+              "number": 77,
+              "position": "Forward"
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "name": "Sandesh Jhingan",
+              "number": 3
+            },
+            {
+              "name": "Alexander Vallejo Minguez",
+              "number": 5
+            },
+            {
+              "name": "Haobam Tomba Singh",
+              "number": 8
+            },
+            {
+              "name": "Christian Borrego Isabel",
+              "number": 9
+            },
+            {
+              "name": "Pedro Alejandro Zalaya Galardon",
+              "number": 15
+            },
+            {
+              "name": "Isak Vanlalruatfela",
+              "number": 19
+            },
+            {
+              "name": "Saveme Tariang",
+              "number": 25
+            },
+            {
+              "name": "Ronney Willson Kharbudon",
+              "number": 35
+            },
+            {
+              "name": "Sitroy Carvalho",
+              "number": 41
+            },
+            {
+              "name": "Muhammed Nemil Valiyattil",
+              "number": 44
+            },
+            {
+              "name": "Bob Jackson Raj",
+              "number": 45
+            }
+          ],
+          "formation": "4-2-3-1",
+          "substitutes": [
+            {
+              "name": "Jorge Ortiz Mendoza",
+              "number": 7,
+              "position": "Forward"
+            },
+            {
+              "name": "Aakash Sangwan",
+              "number": 14,
+              "position": "Defender"
+            },
+            {
+              "name": "Prachit Gaonkar",
+              "number": 22,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Nim Dorjee Tamang",
+              "number": 29,
+              "position": "Defender"
+            },
+            {
+              "name": "Lionel Daryl Rymmei",
+              "number": 33,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Haodamlian Vaiphei",
+              "number": 40,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Rudra Ved",
+              "number": 47,
+              "position": "Defender"
+            },
+            {
+              "name": "Konsam Akash Singh",
+              "number": 48,
+              "position": "Defender"
+            },
+            {
+              "name": "KC Malsawmsanga",
+              "number": 77,
+              "position": "Midfielder"
+            }
+          ]
+        },
+        "sourceUrl": "https://www.indiansuperleague.com/matchcentre/194679",
+        "verifiedAt": "2026-12-09T11:26:59.264714+00:00"
       }
     },
     {
