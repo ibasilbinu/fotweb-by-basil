@@ -85,11 +85,11 @@
   "phaseOneLastKickoff": "2027-01-17T19:30+05:30",
   "sources": {
     "fixtures": {
-      "checkedAt": "2026-12-10T17:00:16.111205+00:00",
+      "checkedAt": "2026-12-10T18:09:29.747765+00:00",
       "outcome": "ok"
     },
     "streams": {
-      "checkedAt": "2026-12-10T17:00:16.111205+00:00",
+      "checkedAt": "2026-12-10T18:09:29.747765+00:00",
       "outcome": "partial"
     }
   },
@@ -140,14 +140,14 @@
     "194676": "2026-12-08T13:28:46.092615+00:00",
     "194677": "2026-12-09T11:26:59.264714+00:00",
     "194678": "2026-12-09T11:26:59.264714+00:00",
-    "194679": "2026-12-10T17:00:16.111205+00:00",
-    "194680": "2026-12-10T17:00:16.111205+00:00",
-    "194681": "2026-12-10T17:00:16.111205+00:00",
-    "194682": "2026-12-10T17:00:16.111205+00:00"
+    "194679": "2026-12-10T18:09:29.747765+00:00",
+    "194680": "2026-12-10T18:09:29.747765+00:00",
+    "194681": "2026-12-10T18:09:29.747765+00:00",
+    "194682": "2026-12-10T18:09:29.747765+00:00"
   },
   "lastCheck": {
-    "checkedAt": "2026-12-10T17:00:16.111205+00:00",
-    "kind": "morning",
+    "checkedAt": "2026-12-10T18:09:29.747765+00:00",
+    "kind": "hourly",
     "failures": [
       "YouTube briFPwg1lTA: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube Xf6exBSRGvw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
@@ -182,9 +182,9 @@
     ],
     "changes": {
       "fixtures": 0,
-      "results": 2,
+      "results": 0,
       "lineups": 0,
-      "streams": 3
+      "streams": 0
     }
   }
 }
