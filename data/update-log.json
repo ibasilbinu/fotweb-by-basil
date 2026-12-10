@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-10T04:27:39.291570+00:00",
+      "kind": "lineup-late",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 29 errors. YouTube Xf6exBSRGvw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube JTWVWk4gnXU: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube PijlGBF_zV4: Public metada",
+      "links": [
+        {
+          "label": "Odisha FC vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194679"
+        },
+        {
+          "label": "Mohun Bagan Super Giant vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194680"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-10T03:00:18.389393+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6295,22 +6315,6 @@
       "kind": "lineup-late",
       "outcome": "partial",
       "summary": "No 19:30 IST fixture on 10 Nov 2026; the official 2026-27 schedule shows the next fixtures begin 20 Nov. 0 match centres checked; no XI or football-data changes. Official ISL YouTube Live/Upcoming metadata was inaccessible; retry required.",
-      "links": [
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-10T16:45:08+05:30",
-      "kind": "lineup-early",
-      "outcome": "partial",
-      "summary": "No 17:00 IST fixture on 10 Nov 2026; the official 2026-27 schedule's next 17:00 IST kickoff is 20 Nov. 0 match centres checked; no lineup or football-data changes. YouTube Live/Upcoming metadata was inaccessible through connected web access; retry required.",
       "links": [
         {
           "label": "Official ISL 2026-27 fixture schedule",

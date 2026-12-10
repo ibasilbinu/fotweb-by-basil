@@ -89,7 +89,7 @@
       "outcome": "ok"
     },
     "streams": {
-      "checkedAt": "2026-12-10T02:59:56.469735+00:00",
+      "checkedAt": "2026-12-10T04:27:18.292868+00:00",
       "outcome": "partial"
     }
   },
@@ -140,12 +140,12 @@
     "194676": "2026-12-08T13:28:46.092615+00:00",
     "194677": "2026-12-09T11:26:59.264714+00:00",
     "194678": "2026-12-09T11:26:59.264714+00:00",
-    "194679": "2026-12-10T02:59:56.469735+00:00",
-    "194680": "2026-12-10T02:59:56.469735+00:00"
+    "194679": "2026-12-10T04:27:18.292868+00:00",
+    "194680": "2026-12-10T04:27:18.292868+00:00"
   },
   "lastCheck": {
-    "checkedAt": "2026-12-10T02:59:56.469735+00:00",
-    "kind": "hourly",
+    "checkedAt": "2026-12-10T04:27:18.292868+00:00",
+    "kind": "lineup-late",
     "failures": [
       "YouTube Xf6exBSRGvw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube JTWVWk4gnXU: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
