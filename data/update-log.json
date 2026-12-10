@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-10T06:14:30.430182+00:00",
+      "kind": "post-match-late",
+      "outcome": "no-change",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Odisha FC vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194679"
+        },
+        {
+          "label": "Mohun Bagan Super Giant vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194680"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-10T04:34:20.246001+00:00",
       "kind": "post-match-early",
       "outcome": "no-change",
@@ -6311,18 +6327,6 @@
         {
           "label": "AIFF ISL 2026–27 fixtures",
           "url": "https://www.the-aiff.com/competitions/isl"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-10T19:09:36+05:30",
-      "kind": "post-match-early",
-      "outcome": "no-change",
-      "summary": "No 17:00 IST fixture was scheduled on 10 Nov 2026. The official 2026–27 fixture page and saved schedule agree; the next 17:00 IST kickoff is 20 Nov. No final result was due.",
-      "links": [
-        {
-          "label": "Official ISL 2026–27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
         }
       ]
     }
