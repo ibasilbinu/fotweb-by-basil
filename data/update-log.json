@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-10T00:46:30.654082+00:00",
+      "kind": "match-retry",
+      "outcome": "updated",
+      "summary": "2 match centres checked; updates: fixtures 0, results 2, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Odisha FC vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194679"
+        },
+        {
+          "label": "Mohun Bagan Super Giant vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194680"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-09T15:08:53.526647+00:00",
       "kind": "morning",
       "outcome": "partial",
@@ -6288,30 +6304,6 @@
     },
     {
       "checkedAt": "2026-11-10T09:49:23.828215+00:00",
-      "kind": "hourly",
-      "outcome": "no-change",
-      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Inter Kashi vs Sporting Club Delhi",
-          "url": "https://www.indiansuperleague.com/matchcentre/194660"
-        },
-        {
-          "label": "Chennaiyin FC vs East Bengal FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194661"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-10T02:34:05.978492+00:00",
       "kind": "hourly",
       "outcome": "no-change",
       "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
