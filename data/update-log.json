@@ -3,6 +3,34 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-11T04:15:59.102283+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 30 errors. YouTube briFPwg1lTA: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Xf6exBSRGvw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube JTWVWk4gnXU: Public metada",
+      "links": [
+        {
+          "label": "Odisha FC vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194679"
+        },
+        {
+          "label": "Mohun Bagan Super Giant vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194680"
+        },
+        {
+          "label": "Kerala Blasters FC vs Sporting Club Delhi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194681"
+        },
+        {
+          "label": "Chennaiyin FC vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194682"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-11T03:15:20.948020+00:00",
       "kind": "match-retry",
       "outcome": "no-change",
@@ -6355,22 +6383,6 @@
       "links": [
         {
           "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-11T08:07:21.061+05:30",
-      "kind": "morning",
-      "outcome": "partial",
-      "summary": "Connected-tool morning check: official ISL 2026–27 schedule still lists Phase 1 through 17 Jan 2027; no new phase or fixture change. YouTube Live/Upcoming metadata was inaccessible (stale footer/DisabledError); local importer checkout failed DNS. 0 match centres checked; 0 pending; 1 source error.",
-      "links": [
-        {
-          "label": "Official ISL fixture schedule",
           "url": "https://www.indiansuperleague.com/schedule-fixtures"
         },
         {
