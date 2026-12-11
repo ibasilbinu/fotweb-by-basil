@@ -3,6 +3,38 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-11T18:26:13.192053+00:00",
+      "kind": "morning",
+      "outcome": "partial",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 30 errors. YouTube briFPwg1lTA: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Xf6exBSRGvw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube JTWVWk4gnXU: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Odisha FC vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194679"
+        },
+        {
+          "label": "Mohun Bagan Super Giant vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194680"
+        },
+        {
+          "label": "Kerala Blasters FC vs Sporting Club Delhi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194681"
+        },
+        {
+          "label": "Chennaiyin FC vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194682"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-11T09:15:22.845074+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6417,22 +6449,6 @@
       "kind": "lineup-late",
       "outcome": "partial",
       "summary": "Official 2026-27 schedule shows no 19:30 IST fixture today; next is 20 Nov: East Bengal FC vs Sporting Club Delhi. 0 match centres checked; no XI changes. YouTube Live/Upcoming returned only the stale 2024 footer; 50 future fixtures still lack verified streams; retry required.",
-      "links": [
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official ISL YouTube Live/Upcoming",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-11T16:43:17+05:30",
-      "kind": "lineup-early",
-      "outcome": "partial",
-      "summary": "No 17:00 IST fixture today; next is 20 Nov: East Bengal FC vs Sporting Club Delhi. 0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase-one schedule ends 17 Jan 2027; 0 pending; 1 YouTube metadata error (stale 2024 footer).",
       "links": [
         {
           "label": "Official ISL 2026-27 fixture schedule",
