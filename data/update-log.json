@@ -3,6 +3,38 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-12T03:22:41.376712+00:00",
+      "kind": "hourly",
+      "outcome": "partial",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 1. Phase: later-phases. 0 pending; 29 errors. YouTube briFPwg1lTA: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Xf6exBSRGvw: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube JTWVWk4gnXU: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Odisha FC vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194679"
+        },
+        {
+          "label": "Mohun Bagan Super Giant vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194680"
+        },
+        {
+          "label": "Kerala Blasters FC vs Sporting Club Delhi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194681"
+        },
+        {
+          "label": "Chennaiyin FC vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194682"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-12T03:11:39.027672+00:00",
       "kind": "match-retry",
       "outcome": "no-change",
@@ -6449,22 +6481,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-11T19:15:31+05:30",
-      "kind": "post-match-early",
-      "outcome": "no-change",
-      "summary": "Official ISL schedule lists no fixture on 11 Nov 2026, so no 17:00 IST final was due. 0 match centres checked; 0 results due; 0 pending. Connected-source backup; local importer not run.",
-      "links": [
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "AIFF ISL 2026-27 fixtures",
-          "url": "https://www.the-aiff.com/competitions/isl"
         }
       ]
     }

@@ -7229,7 +7229,15 @@
       "phase": "league",
       "label": "Match 53",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/tdUFnS9v_ws",
+        "title": "LIVE(English): Kerala Blasters FC vs Punjab FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-12T03:22:23.146514+00:00"
+      }
     },
     {
       "id": "194687",
