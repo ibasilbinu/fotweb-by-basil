@@ -5,7 +5,12 @@ FotWeb is an independent football analytics website for the **Indian Super Leagu
 Follow published fixtures, explore club squads, compare team form and read
 source-linked analysis after the final whistle.
 
-**[Visit FotWeb](https://fotweb.streamlit.app/)** · [Optional branded app](https://ibasilbinu.github.io/fotweb-by-basil/)
+## Live project
+
+- **Live website:** [https://fotweb.streamlit.app/](https://fotweb.streamlit.app/)
+- **Source code:** [GitHub repository](https://github.com/ibasilbinu/fotweb-by-basil)
+- **Installable web app:** [https://ibasilbinu.github.io/fotweb-by-basil/](https://ibasilbinu.github.io/fotweb-by-basil/)
+
 
 The current schedule snapshot contains **13 clubs and 78 Phase 1 fixtures**, from
 **10 October 2026 to 17 January 2027**. Fixtures and source coverage may change.
