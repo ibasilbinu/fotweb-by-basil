@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-12T06:45:28.437301+00:00",
+      "kind": "post-match-early",
+      "outcome": "no-change",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Odisha FC vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194679"
+        },
+        {
+          "label": "Mohun Bagan Super Giant vs Bengaluru FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194680"
+        },
+        {
+          "label": "Kerala Blasters FC vs Sporting Club Delhi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194681"
+        },
+        {
+          "label": "Chennaiyin FC vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194682"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-12T06:42:10.645601+00:00",
       "kind": "lineup-late",
       "outcome": "partial",
@@ -6500,13 +6524,6 @@
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
-    },
-    {
-      "checkedAt": "2026-11-11T17:50:15.307404+00:00",
-      "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": []
     }
   ]
 }
