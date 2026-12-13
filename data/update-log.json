@@ -3,6 +3,34 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-13T16:17:24.053976+00:00",
+      "kind": "morning",
+      "outcome": "partial",
+      "summary": "3 match centres checked; updates: fixtures 0, results 2, lineups 0, streams 1. Phase: later-phases. 0 pending; 32 errors. YouTube qg-2RG0C8Ck: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube BFg89hcudy4: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube wtxmWOcBcDo: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Mumbai City FC vs East Bengal FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194684"
+        },
+        {
+          "label": "Churchill Brothers vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194685"
+        },
+        {
+          "label": "Inter Kashi vs NorthEast United FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194683"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-13T08:35:02.516824+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6600,22 +6628,6 @@
         {
           "label": "Official ISL 2026-27 fixture schedule",
           "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-12T19:06:29+05:30",
-      "kind": "lineup-late",
-      "outcome": "partial",
-      "summary": "Connected-source lineup-late check: official ISL schedule shows no 19:30 IST fixture on 12 Nov; next fixtures start 20 Nov and the published list runs through 17 Jan 2027. 0 match centres checked; no XI was due. YouTube Live/Upcoming metadata was unavailable (stale 2024 footer). 0 updates; 0 pending; 1 source error.",
-      "links": [
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
     }
