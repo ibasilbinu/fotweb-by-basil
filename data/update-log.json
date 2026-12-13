@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-13T05:20:41.107114+00:00",
+      "kind": "lineup-late",
+      "outcome": "partial",
+      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 30 errors. YouTube wtxmWOcBcDo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube briFPwg1lTA: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Xf6exBSRGvw: Public metada",
+      "links": [
+        {
+          "label": "Kerala Blasters FC vs Sporting Club Delhi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194681"
+        },
+        {
+          "label": "Chennaiyin FC vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194682"
+        },
+        {
+          "label": "Inter Kashi vs NorthEast United FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194683"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-13T02:38:51.456363+00:00",
       "kind": "lineup-early",
       "outcome": "partial",
@@ -6562,22 +6586,6 @@
     {
       "checkedAt": "2026-11-12T09:58:29.771705+00:00",
       "kind": "morning",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-12T02:58:48.242149+00:00",
-      "kind": "hourly",
       "outcome": "no-change",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
       "links": [
