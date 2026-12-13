@@ -89,7 +89,7 @@
       "outcome": "ok"
     },
     "streams": {
-      "checkedAt": "2026-12-12T19:39:26.449778+00:00",
+      "checkedAt": "2026-12-13T02:38:25.406372+00:00",
       "outcome": "partial"
     }
   },
@@ -142,14 +142,48 @@
     "194678": "2026-12-09T11:26:59.264714+00:00",
     "194679": "2026-12-12T08:11:35.760981+00:00",
     "194680": "2026-12-12T08:11:35.760981+00:00",
-    "194681": "2026-12-13T01:56:27.948484+00:00",
-    "194682": "2026-12-13T01:56:27.948484+00:00",
-    "194683": "2026-12-13T01:56:27.948484+00:00"
+    "194681": "2026-12-13T02:38:25.406372+00:00",
+    "194682": "2026-12-13T02:38:25.406372+00:00",
+    "194683": "2026-12-13T02:38:25.406372+00:00"
   },
   "lastCheck": {
-    "checkedAt": "2026-12-13T01:56:27.948484+00:00",
-    "kind": "match-retry",
-    "failures": [],
+    "checkedAt": "2026-12-13T02:38:25.406372+00:00",
+    "kind": "lineup-early",
+    "failures": [
+      "YouTube tdUFnS9v_ws: Scheduled stream start is not available yet",
+      "YouTube qg-2RG0C8Ck: Scheduled stream start is not available yet",
+      "YouTube BFg89hcudy4: Scheduled stream start is not available yet",
+      "YouTube wtxmWOcBcDo: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube briFPwg1lTA: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube Xf6exBSRGvw: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube JTWVWk4gnXU: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube PijlGBF_zV4: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube dQ6H61GRvTI: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube ybWT1gaPtJw: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube sZXF1bHiSnY: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube rU8gyfRF1ig: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube zaCl5zbZmfc: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube 5axKMopyqOw: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube Dz8xmnFSQJs: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube mqe2MK5Flw0: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube xwF77FCduk4: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube POSwbb7cqEE: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube 76Xm55SAFj4: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube WCpIrGN_dxs: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube KDvN0-x_IeM: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube oUfIZcRyKBw: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube QT3j7GEOoFk: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube xVLnRfZ2Mh0: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube TXFuTctMNss: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube iQEyDUAbJUA: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube Pk5JUphLm5o: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube b8JRpEc1BUc: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube tYRs4yoQGpo: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube k178PJ6DfII: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube gWexbVfNmFo: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube nZ8rESpcRTU: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity",
+      "YouTube raS61rqsQQI: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity"
+    ],
     "changes": {
       "fixtures": 0,
       "results": 0,
