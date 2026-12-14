@@ -7237,6 +7237,202 @@
         "language": "English",
         "status": "scheduled",
         "verifiedAt": "2026-12-12T03:22:23.146514+00:00"
+      },
+      "lineups": {
+        "home": {
+          "starters": [
+            {
+              "name": "Amrinder Ranjit Singh",
+              "number": 1
+            },
+            {
+              "name": "Rv Hormipam",
+              "number": 4
+            },
+            {
+              "name": "Freddy Lallawmawma",
+              "number": 6
+            },
+            {
+              "name": "Andre Jay Green",
+              "number": 9
+            },
+            {
+              "name": "Adrian Nicolas Luna Retamar",
+              "number": 10
+            },
+            {
+              "name": "Sanan Mohammed K",
+              "number": 11
+            },
+            {
+              "name": "Nebojsa Kosovic",
+              "number": 23
+            },
+            {
+              "name": "Aibanbha Kupar Dohling",
+              "number": 27
+            },
+            {
+              "name": "Fallou Ndiaye",
+              "number": 44
+            },
+            {
+              "name": "Huidrom Naocha Singh",
+              "number": 50
+            },
+            {
+              "name": "Amey Ganesh Ranawade",
+              "number": 55
+            }
+          ],
+          "formation": "4-4-2",
+          "substitutes": [
+            {
+              "name": "Soraisham Sandeep Singh",
+              "number": 3,
+              "position": "Defender"
+            },
+            {
+              "name": "Thingujam Korou Singh",
+              "number": 7,
+              "position": "Forward"
+            },
+            {
+              "name": "Vibin Mohanan",
+              "number": 8,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Dom Sahil Krishe de Noronha Tavora",
+              "number": 15,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Jaganath Jayan",
+              "number": 19,
+              "position": "Defender"
+            },
+            {
+              "name": "Arsh Anwer Shaikh",
+              "number": 31,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Bikash Yumnam",
+              "number": 33,
+              "position": "Defender"
+            },
+            {
+              "name": "Sreekuttan MS",
+              "number": 45,
+              "position": "Forward"
+            },
+            {
+              "name": "Ebindas Yesudasan",
+              "number": 47,
+              "position": "Midfielder"
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "name": "Muhammed Uvais Moyikkal",
+              "number": 2
+            },
+            {
+              "name": "Nikhil N Prabhu",
+              "number": 4
+            },
+            {
+              "name": "Jephthe Patrick Gerard Bahanack",
+              "number": 5
+            },
+            {
+              "name": "Ricky John Shabong",
+              "number": 6
+            },
+            {
+              "name": "Alfred Planas Moya",
+              "number": 10
+            },
+            {
+              "name": "Diego Henrique Oliveira Raposo",
+              "number": 11
+            },
+            {
+              "name": "Khaiminthang Lhungdim",
+              "number": 12
+            },
+            {
+              "name": "Manglenthang Kipgen",
+              "number": 19
+            },
+            {
+              "name": "Laishram Rishikanta Meitei",
+              "number": 22
+            },
+            {
+              "name": "Raphael Eric Messi Bouli",
+              "number": 28
+            },
+            {
+              "name": "Muheet Shabir Khan",
+              "number": 78
+            }
+          ],
+          "formation": "4-2-3-1",
+          "substitutes": [
+            {
+              "name": "Arshdeep Singh Saini",
+              "number": 1,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Bijoy Varghese",
+              "number": 3,
+              "position": "Defender"
+            },
+            {
+              "name": "Bishu Sharma",
+              "number": 18,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Karish Soram",
+              "number": 27,
+              "position": "Defender"
+            },
+            {
+              "name": "Leon Augustine Asokan",
+              "number": 31,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Arshvir Singh",
+              "number": 40,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Ngarin Shaiza",
+              "number": 66,
+              "position": "Defender"
+            },
+            {
+              "name": "Gurkirat Singh",
+              "number": 91,
+              "position": "Forward"
+            },
+            {
+              "name": "Konsam Sanathoi Singh",
+              "number": 99,
+              "position": "Forward"
+            }
+          ]
+        },
+        "sourceUrl": "https://www.indiansuperleague.com/matchcentre/194686",
+        "verifiedAt": "2026-12-14T15:38:49.918583+00:00"
       }
     },
     {
