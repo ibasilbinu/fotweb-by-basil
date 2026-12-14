@@ -7212,11 +7212,11 @@
       "officialStage": "league",
       "broadcast": {
         "url": "https://www.youtube.com/live/qg-2RG0C8Ck",
-        "title": "LIVE (English): Churchill Brothers SC vs FC Goa | MG ISL 2026-27",
+        "title": "FULL REPLAY (English): Churchill Brothers SC vs FC Goa (2-2) | MG ISL 2026-27",
         "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
         "language": "English",
-        "status": "scheduled",
-        "verifiedAt": "2026-12-10T17:00:16.111205+00:00"
+        "status": "ended",
+        "verifiedAt": "2026-12-14T00:54:10.979669+00:00"
       }
     },
     {
@@ -7249,7 +7249,15 @@
       "phase": "league",
       "label": "Match 54",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/KVUAljrrIPs",
+        "title": "LIVE(English): Chennaiyin FC vs Inter Kashi FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-14T00:54:10.979669+00:00"
+      }
     },
     {
       "id": "194688",
@@ -7261,7 +7269,15 @@
       "phase": "league",
       "label": "Match 55",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/UwwIxk0DsfU",
+        "title": "LIVE(English): Odisha FC vs Sporting Club Delhi | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-14T00:54:10.979669+00:00"
+      }
     },
     {
       "id": "194689",
@@ -7273,7 +7289,15 @@
       "phase": "league",
       "label": "Match 56",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/A-s9HrFOYUg",
+        "title": "LIVE(English): Mumbai City FC vs Mohun Bagan Super Giant | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-14T00:54:10.979669+00:00"
+      }
     },
     {
       "id": "194691",
@@ -7292,6 +7316,14 @@
       "dateConfirmation": {
         "source": "site-owner",
         "confirmedAt": "2026-10-15T08:21:17.562Z"
+      },
+      "broadcast": {
+        "url": "https://www.youtube.com/live/X4_IUjmxNNQ",
+        "title": "LIVE(English): Bengaluru FC vs East Bengal FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-14T00:54:10.979669+00:00"
       }
     },
     {
