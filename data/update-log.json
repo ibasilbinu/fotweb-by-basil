@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-14T01:44:17.368090+00:00",
+      "kind": "match-retry",
+      "outcome": "no-change",
+      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Inter Kashi vs NorthEast United FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194683"
+        },
+        {
+          "label": "Mumbai City FC vs East Bengal FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194684"
+        },
+        {
+          "label": "Churchill Brothers vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194685"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-14T00:54:31.553909+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6630,22 +6650,6 @@
       "outcome": "no-change",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
       "links": []
-    },
-    {
-      "checkedAt": "2026-11-12T21:53:31+05:30",
-      "kind": "post-match-late",
-      "outcome": "no-change",
-      "summary": "Official ISL 2026–27 schedule and AIFF fixtures show no 19:30 IST kickoff on 12 Nov; the next published 19:30 IST fixture is Bengaluru FC vs Mumbai City FC on 20 Nov. No unrecorded past fixtures; 0 match centres/results due; 0 changes; 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL 2026–27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "AIFF ISL 2026–27 fixtures",
-          "url": "https://www.the-aiff.com/competitions/isl"
-        }
-      ]
     }
   ]
 }
