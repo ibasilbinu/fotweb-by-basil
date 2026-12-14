@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-14T04:36:06.916546+00:00",
+      "kind": "post-match-early",
+      "outcome": "no-change",
+      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Inter Kashi vs NorthEast United FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194683"
+        },
+        {
+          "label": "Mumbai City FC vs East Bengal FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194684"
+        },
+        {
+          "label": "Churchill Brothers vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194685"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-14T04:31:55.224977+00:00",
       "kind": "lineup-late",
       "outcome": "partial",
@@ -6658,22 +6678,6 @@
       "outcome": "no-change",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
       "links": [
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-12T18:55:42.836024+00:00",
-      "kind": "hourly",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
