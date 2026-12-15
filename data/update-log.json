@@ -3,6 +3,34 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-15T21:54:15.704508+00:00",
+      "kind": "morning",
+      "outcome": "partial",
+      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 30 errors. YouTube tdUFnS9v_ws: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube qg-2RG0C8Ck: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube BFg89hcudy4: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Mumbai City FC vs East Bengal FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194684"
+        },
+        {
+          "label": "Churchill Brothers vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194685"
+        },
+        {
+          "label": "Kerala Blasters FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194686"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-15T12:40:19.036067+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -6796,22 +6824,6 @@
         {
           "label": "AIFF ISL fixtures and results",
           "url": "https://www.the-aiff.com/competitions/isl"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-13T19:03:25+05:30",
-      "kind": "lineup-late",
-      "outcome": "partial",
-      "summary": "Connected lineup-late check: official ISL 2026–27 schedule shows no 19:30 IST kickoff on 13 Nov; next is Bengaluru FC vs Mumbai City FC on 20 Nov. YouTube Live/Upcoming returned only a stale three-line 2024 footer; channel RSS and video oEmbed returned DisabledError, so English streams for 50 future fixtures could not be verified. 0 changes; 0 pending; 1 source error.",
-      "links": [
-        {
-          "label": "Official ISL 2026–27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
     }
