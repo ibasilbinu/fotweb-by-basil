@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-15T07:31:37.084685+00:00",
+      "kind": "match-retry",
+      "outcome": "no-change",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Inter Kashi vs NorthEast United FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194683"
+        },
+        {
+          "label": "Mumbai City FC vs East Bengal FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194684"
+        },
+        {
+          "label": "Churchill Brothers vs FC Goa",
+          "url": "https://www.indiansuperleague.com/matchcentre/194685"
+        },
+        {
+          "label": "Kerala Blasters FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194686"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-14T17:45:04.360292+00:00",
       "kind": "morning",
       "outcome": "partial",
@@ -6734,13 +6758,6 @@
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
-    },
-    {
-      "checkedAt": "2026-11-12T23:38:08.726404+00:00",
-      "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": []
     }
   ]
 }
