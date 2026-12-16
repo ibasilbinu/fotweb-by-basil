@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-16T20:12:40.602261+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 34 errors. YouTube X4_IUjmxNNQ: Scheduled stream start is not available yet; YouTube A-s9HrFOYUg: Scheduled stream start is not available yet; YouTube UwwIxk0DsfU: Scheduled stream start is not available yet; YouTube KVUAljrrIPs: Scheduled stream start is not available yet; YouTube tdUFnS",
+      "links": [
+        {
+          "label": "Kerala Blasters FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194686"
+        },
+        {
+          "label": "Chennaiyin FC vs Inter Kashi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194687"
+        },
+        {
+          "label": "Odisha FC vs Sporting Club Delhi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194688"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-16T19:52:05.194878+00:00",
       "kind": "match-retry",
       "outcome": "no-change",
@@ -6926,13 +6950,6 @@
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
-    },
-    {
-      "checkedAt": "2026-11-13T22:53:18.980893+00:00",
-      "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": []
     }
   ]
 }
