@@ -85,11 +85,11 @@
   "phaseOneLastKickoff": "2027-01-17T19:30+05:30",
   "sources": {
     "fixtures": {
-      "checkedAt": "2026-12-16T13:36:37.576833+00:00",
+      "checkedAt": "2026-12-16T17:57:25.739460+00:00",
       "outcome": "ok"
     },
     "streams": {
-      "checkedAt": "2026-12-16T13:36:37.576833+00:00",
+      "checkedAt": "2026-12-16T17:57:25.739460+00:00",
       "outcome": "partial"
     }
   },
@@ -147,15 +147,15 @@
     "194683": "2026-12-15T12:39:58.892405+00:00",
     "194684": "2026-12-16T07:41:15.238814+00:00",
     "194685": "2026-12-16T13:36:37.576833+00:00",
-    "194686": "2026-12-16T13:36:37.576833+00:00",
-    "194687": "2026-12-16T13:36:37.576833+00:00",
-    "194688": "2026-12-16T13:36:37.576833+00:00"
+    "194686": "2026-12-16T17:57:25.739460+00:00",
+    "194687": "2026-12-16T17:57:25.739460+00:00",
+    "194688": "2026-12-16T17:57:25.739460+00:00"
   },
   "lastCheck": {
-    "checkedAt": "2026-12-16T13:36:37.576833+00:00",
-    "kind": "morning",
+    "checkedAt": "2026-12-16T17:57:25.739460+00:00",
+    "kind": "hourly",
     "failures": [
-      "YouTube UwwIxk0DsfU: Scheduled stream start is not available yet",
+      "YouTube UwwIxk0DsfU: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube KVUAljrrIPs: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube tdUFnS9v_ws: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube qg-2RG0C8Ck: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
@@ -190,9 +190,9 @@
     ],
     "changes": {
       "fixtures": 0,
-      "results": 1,
-      "lineups": 1,
-      "streams": 1
+      "results": 2,
+      "lineups": 0,
+      "streams": 2
     }
   }
 }
