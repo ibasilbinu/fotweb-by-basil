@@ -7448,11 +7448,11 @@
       "officialStage": "league",
       "broadcast": {
         "url": "https://www.youtube.com/live/KVUAljrrIPs",
-        "title": "LIVE(English): Chennaiyin FC vs Inter Kashi FC | MG ISL 2026-27",
+        "title": "LIVE (English): Chennaiyin FC vs Inter Kashi FC | MG ISL 2026-27",
         "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
         "language": "English",
-        "status": "scheduled",
-        "verifiedAt": "2026-12-14T00:54:10.979669+00:00"
+        "status": "ended",
+        "verifiedAt": "2026-12-16T13:36:37.576833+00:00"
       }
     },
     {
@@ -7473,6 +7473,202 @@
         "language": "English",
         "status": "scheduled",
         "verifiedAt": "2026-12-14T00:54:10.979669+00:00"
+      },
+      "lineups": {
+        "home": {
+          "starters": [
+            {
+              "name": "Saurabh Bhanwala",
+              "number": 6
+            },
+            {
+              "name": "Lalthathanga Khawlhring",
+              "number": 7
+            },
+            {
+              "name": "Everton Nascimento de Mendonça",
+              "number": 8
+            },
+            {
+              "name": "Rahul Kannoly Praveen",
+              "number": 10
+            },
+            {
+              "name": "Rahim Ali",
+              "number": 11
+            },
+            {
+              "name": "Saviour Gama",
+              "number": 13
+            },
+            {
+              "name": "Giorgi Aburjania",
+              "number": 29
+            },
+            {
+              "name": "Edwin Sydney Vanspaul Henry",
+              "number": 33
+            },
+            {
+              "name": "Hrithik Tiwari",
+              "number": 55
+            },
+            {
+              "name": "Stephen Eze",
+              "number": 66
+            },
+            {
+              "name": "Nihal Sudeesh",
+              "number": 77
+            }
+          ],
+          "formation": "4-4-2",
+          "substitutes": [
+            {
+              "name": "Suhair Vadakkepeedika",
+              "number": 15,
+              "position": "Forward"
+            },
+            {
+              "name": "Nandhakumar Sekar",
+              "number": 22,
+              "position": "Forward"
+            },
+            {
+              "name": "Jeremy Zohminghlua",
+              "number": 23,
+              "position": "Defender"
+            },
+            {
+              "name": "Moirangthem Thoiba Singh",
+              "number": 24,
+              "position": "Defender"
+            },
+            {
+              "name": "K Lalrinfela",
+              "number": 25,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Vanlalzuidika Chhakchhuak",
+              "number": 34,
+              "position": "Defender"
+            },
+            {
+              "name": "Narendra Naik",
+              "number": 39,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Mahmoud Eid",
+              "number": 93,
+              "position": "Forward"
+            },
+            {
+              "name": "Manas Dubey",
+              "number": 99,
+              "position": "Goalkeeper"
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "name": "Lalrinliana Hnamte",
+              "number": 4
+            },
+            {
+              "name": "Ashutosh Mehta",
+              "number": 6
+            },
+            {
+              "name": "Rodrigo Araujo da Silva Filho",
+              "number": 7
+            },
+            {
+              "name": "David Richard Ndayishimiye",
+              "number": 8
+            },
+            {
+              "name": "Juan Sebastian Pena Bermudez",
+              "number": 10
+            },
+            {
+              "name": "Augustine Lalrochana",
+              "number": 18
+            },
+            {
+              "name": "Lamgoulen SemkholunS",
+              "number": 19
+            },
+            {
+              "name": "Nora Fernandes",
+              "number": 20
+            },
+            {
+              "name": "Mohammed Aimen",
+              "number": 23
+            },
+            {
+              "name": "Manoj Mohammad",
+              "number": 41
+            },
+            {
+              "name": "Carlos Manuel dos Santos Fortes",
+              "number": 99
+            }
+          ],
+          "formation": "4-4-2",
+          "substitutes": [
+            {
+              "name": "Mohammed Kaif",
+              "number": 5,
+              "position": "Defender"
+            },
+            {
+              "name": "Clarence Savio Fernandes",
+              "number": 15,
+              "position": "Defender"
+            },
+            {
+              "name": "Mohammed Azhar",
+              "number": 24,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Yanglem Sanatomba Singh",
+              "number": 25,
+              "position": "Defender"
+            },
+            {
+              "name": "Sourav Kumar",
+              "number": 27,
+              "position": "Forward"
+            },
+            {
+              "name": "Thokchom Diamond Singh",
+              "number": 30,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Vishal Yadav",
+              "number": 31,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Junior Harrison Nduka",
+              "number": 45,
+              "position": "Defender"
+            },
+            {
+              "name": "Akshat Mehra",
+              "number": 66,
+              "position": "Midfielder"
+            }
+          ]
+        },
+        "sourceUrl": "https://www.indiansuperleague.com/matchcentre/194688",
+        "verifiedAt": "2026-12-16T13:36:37.576833+00:00"
       }
     },
     {
