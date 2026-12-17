@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "updatedAt": "2026-12-16T17:57:25.739460+00:00",
+  "updatedAt": "2026-12-17T16:26:09.459464+00:00",
   "matches": [
     {
       "id": "194634",
@@ -38179,6 +38179,1438 @@
           "type": "substitution",
           "playerIn": "Nandhakumar Sekar",
           "playerOut": "Rahim Ali"
+        }
+      ]
+    },
+    {
+      "id": "194689",
+      "date": "2026-12-17",
+      "home": "Mumbai City FC",
+      "away": "Mohun Bagan Super Giant",
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "status": "FT",
+      "phase": "league",
+      "officialStage": "League",
+      "verifiedAt": "2026-12-17T16:26:09.459464+00:00",
+      "sources": [
+        {
+          "label": "Indian Super League official match centre",
+          "url": "https://www.indiansuperleague.com/matchcentre/194689"
+        }
+      ],
+      "matchUrl": "https://www.indiansuperleague.com/matchcentre/194689",
+      "venue": "Mumbai Football Arena, Mumbai",
+      "report": "Mumbai City FC 2–2 Mohun Bagan Super Giant. Full-time; result confirmed by the official ISL match centre.",
+      "lineups": {
+        "home": {
+          "starters": [
+            {
+              "name": "Lazar Cirkovic",
+              "number": 4
+            },
+            {
+              "name": "Farukh Haji Kasam Choudhary",
+              "number": 7
+            },
+            {
+              "name": "Sergio Llamas Pardo",
+              "number": 8
+            },
+            {
+              "name": "Wilmar Jordan Gil",
+              "number": 9
+            },
+            {
+              "name": "Bawitlung Lalnuntluanga",
+              "number": 14
+            },
+            {
+              "name": "Akash Mishra",
+              "number": 31
+            },
+            {
+              "name": "Sahil Panwar",
+              "number": 36
+            },
+            {
+              "name": "Zothanpuia",
+              "number": 45
+            },
+            {
+              "name": "Ashish Sibi",
+              "number": 89
+            },
+            {
+              "name": "Noufal P.N",
+              "number": 92
+            },
+            {
+              "name": "Luka Majcen",
+              "number": 99
+            }
+          ],
+          "formation": "3-5-2",
+          "substitutes": [
+            {
+              "name": "Dhruv Alva",
+              "number": 2,
+              "position": "Defender"
+            },
+            {
+              "name": "Carlos Javier Delgado Rodriguez",
+              "number": 5,
+              "position": "Defender"
+            },
+            {
+              "name": "Brandon Fernandes",
+              "number": 10,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Hadrian Benavenuto dos Santos",
+              "number": 11,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Bijay Chhetri",
+              "number": 17,
+              "position": "Defender"
+            },
+            {
+              "name": "Hridaya Jain",
+              "number": 19,
+              "position": "Forward"
+            },
+            {
+              "name": "Muhammed Ajsal",
+              "number": 22,
+              "position": "Forward"
+            },
+            {
+              "name": "Rehenesh Thumbirumbu Paramba",
+              "number": 23,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Nathan Asher Rodrigues",
+              "number": 27,
+              "position": "Defender"
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "name": "Vishal Kaith",
+              "number": 1
+            },
+            {
+              "name": "Mehtab Singh",
+              "number": 5
+            },
+            {
+              "name": "Anirudh Thapa",
+              "number": 6
+            },
+            {
+              "name": "Samir Zeljkovic",
+              "number": 8
+            },
+            {
+              "name": "Lallianzuala Chhangte",
+              "number": 9
+            },
+            {
+              "name": "Subhasish Prodyut Bose",
+              "number": 15
+            },
+            {
+              "name": "Alberto Rodriguez Martin",
+              "number": 21
+            },
+            {
+              "name": "Deepak Tangri",
+              "number": 22
+            },
+            {
+              "name": "Jamie MacLaren",
+              "number": 29
+            },
+            {
+              "name": "Alex Saji",
+              "number": 40
+            },
+            {
+              "name": "Dejan Drazic",
+              "number": 71
+            }
+          ],
+          "formation": "4-3-3",
+          "substitutes": [
+            {
+              "name": "Liston Colaco",
+              "number": 7,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Miguel Figueira Damasceno",
+              "number": 10,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Manvir Singh",
+              "number": 11,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Abhishek Dhananjay Suryavanshi",
+              "number": 16,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Kiyan Nassiri Giri",
+              "number": 17,
+              "position": "Forward"
+            },
+            {
+              "name": "Lee Harry Erwin",
+              "number": 19,
+              "position": "Forward"
+            },
+            {
+              "name": "Syed Zahid Hussain Bukhari",
+              "number": 24,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Tekcham Abhishek Singh",
+              "number": 27,
+              "position": "Defender"
+            },
+            {
+              "name": "Suhail Ahmad Bhat",
+              "number": 72,
+              "position": "Forward"
+            }
+          ]
+        }
+      },
+      "stats": {
+        "home": {
+          "possession": 40,
+          "shots": 23,
+          "shotsOnTarget": 8,
+          "corners": 8,
+          "fouls": 12,
+          "offsides": 4,
+          "yellowCards": 1,
+          "redCards": 0,
+          "passes": 285,
+          "passAccuracy": 78,
+          "tackles": 15,
+          "interceptions": 9,
+          "clearances": 46,
+          "saves": 2
+        },
+        "away": {
+          "possession": 60,
+          "shots": 22,
+          "shotsOnTarget": 4,
+          "corners": 10,
+          "fouls": 11,
+          "offsides": 1,
+          "yellowCards": 4,
+          "redCards": 0,
+          "passes": 409,
+          "passAccuracy": 85,
+          "tackles": 10,
+          "interceptions": 7,
+          "clearances": 17,
+          "saves": 6
+        }
+      },
+      "players": [
+        {
+          "name": "Lazar Cirkovic",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 2,
+          "passes": 19,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Farukh Haji Kasam Choudhary",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 28,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Sergio Llamas Pardo",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 41,
+          "tackles": 6,
+          "saves": 0
+        },
+        {
+          "name": "Wilmar Jordan Gil",
+          "side": "home",
+          "position": "Forward",
+          "goals": 1,
+          "assists": 0,
+          "shots": 4,
+          "passes": 36,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Bawitlung Lalnuntluanga",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 10,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Akash Mishra",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 2,
+          "passes": 30,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Sahil Panwar",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 13,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Zothanpuia",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 4,
+          "passes": 29,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Ashish Sibi",
+          "side": "home",
+          "position": "Goalkeeper",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 17,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Noufal P.N",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 3,
+          "passes": 29,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Luka Majcen",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 1,
+          "shots": 6,
+          "passes": 16,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Carlos Javier Delgado Rodriguez",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 0,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Brandon Fernandes",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 2,
+          "passes": 16,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Bijay Chhetri",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 1,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Vishal Kaith",
+          "side": "away",
+          "position": "Goalkeeper",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 21,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Mehtab Singh",
+          "side": "away",
+          "position": "Defender",
+          "goals": 1,
+          "assists": 0,
+          "shots": 2,
+          "passes": 34,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Anirudh Thapa",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 4,
+          "passes": 48,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Samir Zeljkovic",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 18,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Lallianzuala Chhangte",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 12,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Subhasish Prodyut Bose",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 53,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Alberto Rodriguez Martin",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 52,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Deepak Tangri",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 22,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Jamie MacLaren",
+          "side": "away",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 2,
+          "passes": 8,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Alex Saji",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 22,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Dejan Drazic",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 3,
+          "passes": 28,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Liston Colaco",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 1,
+          "shots": 3,
+          "passes": 23,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Miguel Figueira Damasceno",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 1,
+          "assists": 0,
+          "shots": 1,
+          "passes": 27,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Manvir Singh",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 19,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Kiyan Nassiri Giri",
+          "side": "away",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 16,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Lee Harry Erwin",
+          "side": "away",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 6,
+          "tackles": 0,
+          "saves": 0
+        }
+      ],
+      "events": [
+        {
+          "minute": 6,
+          "side": "away",
+          "type": "goal",
+          "player": "Mehtab Singh"
+        },
+        {
+          "minute": 8,
+          "side": "home",
+          "type": "own_goal",
+          "player": "Mehtab Singh"
+        },
+        {
+          "minute": 23,
+          "side": "home",
+          "type": "goal",
+          "player": "Wilmar Jordan Gil",
+          "assist": "Luka Majcen"
+        },
+        {
+          "minute": 30,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Manvir Singh",
+          "playerOut": "Lallianzuala Chhangte"
+        },
+        {
+          "minute": 31,
+          "side": "away",
+          "type": "yellow_card",
+          "player": "Deepak Tangri"
+        },
+        {
+          "minute": 45,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Liston Colaco",
+          "playerOut": "Deepak Tangri"
+        },
+        {
+          "minute": 45,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Kiyan Nassiri Giri",
+          "playerOut": "Alex Saji"
+        },
+        {
+          "minute": 46,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Brandon Fernandes",
+          "playerOut": "Bawitlung Lalnuntluanga"
+        },
+        {
+          "minute": 49,
+          "side": "away",
+          "type": "yellow_card",
+          "player": "Dejan Drazic"
+        },
+        {
+          "minute": 54,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Miguel Figueira Damasceno",
+          "playerOut": "Samir Zeljkovic"
+        },
+        {
+          "minute": 60,
+          "side": "away",
+          "type": "goal",
+          "player": "Miguel Figueira Damasceno",
+          "assist": "Liston Colaco"
+        },
+        {
+          "minute": 71,
+          "side": "away",
+          "type": "yellow_card",
+          "player": "Subhasish Prodyut Bose"
+        },
+        {
+          "minute": 77,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Lee Harry Erwin",
+          "playerOut": "Dejan Drazic"
+        },
+        {
+          "minute": 85,
+          "side": "away",
+          "type": "yellow_card",
+          "player": "Mehtab Singh"
+        },
+        {
+          "minute": 87,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Bijay Chhetri",
+          "playerOut": "Wilmar Jordan Gil"
+        },
+        {
+          "minute": 88,
+          "side": "home",
+          "type": "yellow_card",
+          "player": "Brandon Fernandes"
+        },
+        {
+          "minute": 90,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Carlos Javier Delgado Rodriguez",
+          "playerOut": "Sergio Llamas Pardo",
+          "addedMinute": 5
+        }
+      ]
+    },
+    {
+      "id": "194691",
+      "date": "2026-12-17",
+      "home": "Bengaluru FC",
+      "away": "East Bengal FC",
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "status": "FT",
+      "phase": "league",
+      "officialStage": "League",
+      "verifiedAt": "2026-12-17T16:26:09.459464+00:00",
+      "sources": [
+        {
+          "label": "Indian Super League official match centre",
+          "url": "https://www.indiansuperleague.com/matchcentre/194691"
+        }
+      ],
+      "matchUrl": "https://www.indiansuperleague.com/matchcentre/194691",
+      "venue": "Sree Kanteerava Stadium, Bengaluru",
+      "report": "Bengaluru FC 3–3 East Bengal FC. Full-time; result confirmed by the official ISL match centre.",
+      "lineups": {
+        "home": {
+          "starters": [
+            {
+              "name": "Gurpreet Singh Sandhu",
+              "number": 1
+            },
+            {
+              "name": "Menno Robert Maria Koch",
+              "number": 3
+            },
+            {
+              "name": "Chinglensana Singh Konsham",
+              "number": 4
+            },
+            {
+              "name": "Manuel Ignacio Iriondo",
+              "number": 5
+            },
+            {
+              "name": "Borja Martinez Giner",
+              "number": 7
+            },
+            {
+              "name": "Mihailo Perovic",
+              "number": 9
+            },
+            {
+              "name": "Ryan Dale Williams",
+              "number": 10
+            },
+            {
+              "name": "Haobam Ricky Meetei",
+              "number": 18
+            },
+            {
+              "name": "Fanai Lalremtluanga",
+              "number": 23
+            },
+            {
+              "name": "Vinith Venkatesh",
+              "number": 31
+            },
+            {
+              "name": "Roshan Singh Naorem",
+              "number": 32
+            }
+          ],
+          "formation": "4-1-4-1",
+          "substitutes": [
+            {
+              "name": "Sandro Anibal Embalo",
+              "number": 6,
+              "position": "Defender"
+            },
+            {
+              "name": "Suresh Singh Wangjam",
+              "number": 8,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Soham Varshneya",
+              "number": 14,
+              "position": "Forward"
+            },
+            {
+              "name": "Monirul Molla",
+              "number": 17,
+              "position": "Forward"
+            },
+            {
+              "name": "Muhammed Ashique Kuruniyan",
+              "number": 22,
+              "position": "Forward"
+            },
+            {
+              "name": "Nikhil Chandrashekar Poojary",
+              "number": 27,
+              "position": "Defender"
+            },
+            {
+              "name": "Lalthuammawia Ralte",
+              "number": 28,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Sahil Poonia",
+              "number": 30,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Chingambam Shivaldo Singh",
+              "number": 51,
+              "position": "Defender"
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "name": "Phurba Tempa Lachenpa",
+              "number": 1
+            },
+            {
+              "name": "Lalchungnunga",
+              "number": 5
+            },
+            {
+              "name": "Daniel Ramirez Fernandez",
+              "number": 11
+            },
+            {
+              "name": "Raynier Raymond Fernandes",
+              "number": 20
+            },
+            {
+              "name": "Diego Zivulic",
+              "number": 21
+            },
+            {
+              "name": "Thounaojam Jeakson Singh",
+              "number": 25
+            },
+            {
+              "name": "Jay Gupta",
+              "number": 27
+            },
+            {
+              "name": "Bipin Singh Thounaojam",
+              "number": 29
+            },
+            {
+              "name": "Sandip Mandi",
+              "number": 34
+            },
+            {
+              "name": "Mohammed Asif Khan",
+              "number": 36
+            },
+            {
+              "name": "Lukasz Zwolinski",
+              "number": 99
+            }
+          ],
+          "formation": "3-5-2",
+          "substitutes": [
+            {
+              "name": "Hardik Bhatt",
+              "number": 3,
+              "position": "Defender"
+            },
+            {
+              "name": "Anwar Ali",
+              "number": 4,
+              "position": "Defender"
+            },
+            {
+              "name": "Vishnu Puthiya Valappill",
+              "number": 7,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Danish Farooq",
+              "number": 12,
+              "position": "Midfielder"
+            },
+            {
+              "name": "David Lalhlansanga",
+              "number": 14,
+              "position": "Forward"
+            },
+            {
+              "name": "Narender Gahlot",
+              "number": 18,
+              "position": "Defender"
+            },
+            {
+              "name": "Rohit Danu",
+              "number": 19,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Sonam Tsewang Lhokham",
+              "number": 69,
+              "position": "Defender"
+            },
+            {
+              "name": "Gourab Shaw",
+              "number": 95,
+              "position": "Goalkeeper"
+            }
+          ]
+        }
+      },
+      "stats": {
+        "home": {
+          "possession": 68,
+          "shots": 17,
+          "shotsOnTarget": 7,
+          "corners": 10,
+          "fouls": 7,
+          "offsides": 1,
+          "yellowCards": 3,
+          "redCards": 0,
+          "passes": 591,
+          "passAccuracy": 90,
+          "tackles": 11,
+          "interceptions": 4,
+          "clearances": 15,
+          "saves": 1
+        },
+        "away": {
+          "possession": 32,
+          "shots": 5,
+          "shotsOnTarget": 4,
+          "corners": 4,
+          "fouls": 8,
+          "offsides": 5,
+          "yellowCards": 3,
+          "redCards": 0,
+          "passes": 285,
+          "passAccuracy": 76,
+          "tackles": 15,
+          "interceptions": 10,
+          "clearances": 35,
+          "saves": 4
+        }
+      },
+      "players": [
+        {
+          "name": "Gurpreet Singh Sandhu",
+          "side": "home",
+          "position": "Goalkeeper",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 10,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Menno Robert Maria Koch",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 75,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Chinglensana Singh Konsham",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 71,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Manuel Ignacio Iriondo",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 2,
+          "passes": 81,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Borja Martinez Giner",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 1,
+          "shots": 4,
+          "passes": 42,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Mihailo Perovic",
+          "side": "home",
+          "position": "Forward",
+          "goals": 2,
+          "assists": 1,
+          "shots": 3,
+          "passes": 17,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Ryan Dale Williams",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 34,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Haobam Ricky Meetei",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 35,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Fanai Lalremtluanga",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 1,
+          "shots": 0,
+          "passes": 32,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Vinith Venkatesh",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 1,
+          "assists": 0,
+          "shots": 2,
+          "passes": 59,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Roshan Singh Naorem",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 2,
+          "passes": 50,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Suresh Singh Wangjam",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 11,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Soham Varshneya",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 20,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Monirul Molla",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 0,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Muhammed Ashique Kuruniyan",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 11,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Chingambam Shivaldo Singh",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 43,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Phurba Tempa Lachenpa",
+          "side": "away",
+          "position": "Goalkeeper",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 21,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Lalchungnunga",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 26,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Daniel Ramirez Fernandez",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 1,
+          "assists": 0,
+          "shots": 2,
+          "passes": 33,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Raynier Raymond Fernandes",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 1,
+          "assists": 0,
+          "shots": 1,
+          "passes": 24,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Diego Zivulic",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 34,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Thounaojam Jeakson Singh",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 11,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Jay Gupta",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 18,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Bipin Singh Thounaojam",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 23,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Sandip Mandi",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 24,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Mohammed Asif Khan",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 1,
+          "assists": 1,
+          "shots": 1,
+          "passes": 17,
+          "tackles": 4,
+          "saves": 0
+        },
+        {
+          "name": "Lukasz Zwolinski",
+          "side": "away",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 1,
+          "shots": 1,
+          "passes": 27,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Hardik Bhatt",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 2,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Anwar Ali",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 12,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Danish Farooq",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 13,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "David Lalhlansanga",
+          "side": "away",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 0,
+          "tackles": 0,
+          "saves": 0
+        }
+      ],
+      "events": [
+        {
+          "minute": 14,
+          "side": "home",
+          "type": "goal",
+          "player": "Mihailo Perovic",
+          "assist": "Fanai Lalremtluanga"
+        },
+        {
+          "minute": 22,
+          "side": "away",
+          "type": "goal",
+          "player": "Daniel Ramirez Fernandez",
+          "assist": "Mohammed Asif Khan"
+        },
+        {
+          "minute": 26,
+          "side": "away",
+          "type": "yellow_card",
+          "player": "Mohammed Asif Khan"
+        },
+        {
+          "minute": 27,
+          "side": "away",
+          "type": "yellow_card",
+          "player": "Lalchungnunga"
+        },
+        {
+          "minute": 28,
+          "side": "away",
+          "type": "goal",
+          "player": "Raynier Raymond Fernandes",
+          "assist": "Lukasz Zwolinski"
+        },
+        {
+          "minute": 35,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Anwar Ali",
+          "playerOut": "Thounaojam Jeakson Singh"
+        },
+        {
+          "minute": 36,
+          "side": "away",
+          "type": "goal",
+          "player": "Mohammed Asif Khan"
+        },
+        {
+          "minute": 44,
+          "side": "home",
+          "type": "goal",
+          "player": "Vinith Venkatesh",
+          "assist": "Mihailo Perovic"
+        },
+        {
+          "minute": 45,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Soham Varshneya",
+          "playerOut": "Fanai Lalremtluanga"
+        },
+        {
+          "minute": 45,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Chingambam Shivaldo Singh",
+          "playerOut": "Haobam Ricky Meetei"
+        },
+        {
+          "minute": 48,
+          "side": "home",
+          "type": "yellow_card",
+          "player": "Manuel Ignacio Iriondo"
+        },
+        {
+          "minute": 53,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Danish Farooq",
+          "playerOut": "Mohammed Asif Khan"
+        },
+        {
+          "minute": 63,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Muhammed Ashique Kuruniyan",
+          "playerOut": "Roshan Singh Naorem"
+        },
+        {
+          "minute": 70,
+          "side": "home",
+          "type": "goal",
+          "player": "Mihailo Perovic",
+          "assist": "Borja Martinez Giner"
+        },
+        {
+          "minute": 76,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Suresh Singh Wangjam",
+          "playerOut": "Vinith Venkatesh"
+        },
+        {
+          "minute": 82,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Hardik Bhatt",
+          "playerOut": "Daniel Ramirez Fernandez"
+        },
+        {
+          "minute": 82,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "David Lalhlansanga",
+          "playerOut": "Bipin Singh Thounaojam"
+        },
+        {
+          "minute": 88,
+          "side": "home",
+          "type": "yellow_card",
+          "player": "Muhammed Ashique Kuruniyan"
+        },
+        {
+          "minute": 88,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Monirul Molla",
+          "playerOut": "Manuel Ignacio Iriondo"
+        },
+        {
+          "minute": 90,
+          "side": "away",
+          "type": "yellow_card",
+          "player": "Diego Zivulic",
+          "addedMinute": 5
+        },
+        {
+          "minute": 90,
+          "side": "home",
+          "type": "yellow_card",
+          "player": "Menno Robert Maria Koch",
+          "addedMinute": 5
         }
       ]
     }

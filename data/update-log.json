@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-17T16:26:11.673958+00:00",
+      "kind": "match-retry",
+      "outcome": "updated",
+      "summary": "4 match centres checked; updates: fixtures 0, results 2, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Mumbai City FC vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194689"
+        },
+        {
+          "label": "Bengaluru FC vs East Bengal FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194691"
+        },
+        {
+          "label": "Chennaiyin FC vs Inter Kashi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194687"
+        },
+        {
+          "label": "Odisha FC vs Sporting Club Delhi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194688"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-17T13:03:16.521517+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -7014,18 +7038,6 @@
       "outcome": "no-change",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
       "links": []
-    },
-    {
-      "checkedAt": "2026-11-14T21:49:48.986+05:30",
-      "kind": "post-match-late",
-      "outcome": "partial",
-      "summary": "Official ISL 2026-27 fixture page and FotWeb snapshot show no 19:30 IST kickoff on 14 Nov; next matchday is 20 Nov. No match centres due; 28 results preserved; 0 pending. Local importer not executed: git clone failed: Could not resolve host: github.com.",
-      "links": [
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        }
-      ]
     }
   ]
 }
