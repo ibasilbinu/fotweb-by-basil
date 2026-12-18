@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-18T18:22:34.453967+00:00",
+      "kind": "post-match-early",
+      "outcome": "no-change",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Chennaiyin FC vs Inter Kashi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194687"
+        },
+        {
+          "label": "Odisha FC vs Sporting Club Delhi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194688"
+        },
+        {
+          "label": "Mumbai City FC vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194689"
+        },
+        {
+          "label": "Bengaluru FC vs East Bengal FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194691"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-18T18:18:33.825306+00:00",
       "kind": "lineup-late",
       "outcome": "partial",
@@ -7244,22 +7268,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-15T13:40:03+00:00",
-      "kind": "post-match-early",
-      "outcome": "partial",
-      "summary": "15 Nov 17:00 IST check: no fixture scheduled; official ISL and AIFF listings agree, next 17:00 match is East Bengal FC–Sporting Club Delhi on 20 Nov. 0 match centres, 0 result updates, 0 pending. Manual source check completed; local importer unavailable because git ls-remote could not resolve github.com. Preserved 78 fixtures and 28 results.",
-      "links": [
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "AIFF Indian Super League fixtures",
-          "url": "https://www.the-aiff.com/competitions/isl"
         }
       ]
     }
