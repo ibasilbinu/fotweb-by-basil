@@ -3,6 +3,34 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-18T16:39:50.855652+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 28 errors. YouTube X4_IUjmxNNQ: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube A-s9HrFOYUg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube UwwIxk0DsfU: Public metada",
+      "links": [
+        {
+          "label": "Chennaiyin FC vs Inter Kashi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194687"
+        },
+        {
+          "label": "Odisha FC vs Sporting Club Delhi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194688"
+        },
+        {
+          "label": "Mumbai City FC vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194689"
+        },
+        {
+          "label": "Bengaluru FC vs East Bengal FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194691"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-18T16:14:53.051095+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -7212,22 +7240,6 @@
       "kind": "lineup-early",
       "outcome": "partial",
       "summary": "2026-27 schedule: no 15 Nov 17:00 IST fixture; next published fixtures start 20 Nov. No match centres/XIs due. Official YouTube Live/Upcoming unavailable (stale ©2024 footer; channel-ID /streams and /live returned DisabledError). Local importer not run: git ls-remote failed: Could not resolve host: github.com. Preserved 78 fixtures, 28 results, 28 verified broadcasts; 0 pending.",
-      "links": [
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-15T11:14:21.960Z",
-      "kind": "lineup-early",
-      "outcome": "partial",
-      "summary": "Official 2026-27 fixture listing has no 15 Nov match; next published fixtures start 20 Nov. 0 match centres/XIs due. Official YouTube Live/Upcoming browser check returned stale ©2024 footer; channel-ID /streams and /live returned DisabledError. Local importer unavailable (Could not resolve host: github.com). Preserved 78 fixtures, 28 results and 28 verified broadcasts; 0 pending.",
       "links": [
         {
           "label": "Official ISL 2026-27 fixture schedule",
