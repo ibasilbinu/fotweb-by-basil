@@ -3,6 +3,38 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-19T08:12:42.085127+00:00",
+      "kind": "morning",
+      "outcome": "partial",
+      "summary": "4 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 4 errors. YouTube q31odCjdzVo: Scheduled stream start is not available yet; YouTube v5Md055MEQo: Scheduled stream start is not available yet; YouTube X4_IUjmxNNQ: Scheduled stream start is not available yet; YouTube SxeRmJxI30c: Scheduled stream start is not available yet",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Chennaiyin FC vs Inter Kashi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194687"
+        },
+        {
+          "label": "Odisha FC vs Sporting Club Delhi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194688"
+        },
+        {
+          "label": "Mumbai City FC vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194689"
+        },
+        {
+          "label": "Bengaluru FC vs East Bengal FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194691"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-19T06:12:28.271668+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -7335,18 +7367,6 @@
       "outcome": "no-change",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
       "links": []
-    },
-    {
-      "checkedAt": "2026-11-15T19:26:59.553198+00:00",
-      "kind": "lineup-late",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
     }
   ]
 }
