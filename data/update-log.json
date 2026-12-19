@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-19T15:48:16.645653+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 33 errors. YouTube q31odCjdzVo: ERROR: [youtube] q31odCjdzVo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem; YouTube 68BKuJP5UNg: ERROR: [youtube] 68BKuJP5UNg: Failed to extract any pl",
+      "links": [
+        {
+          "label": "Mumbai City FC vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194689"
+        },
+        {
+          "label": "Bengaluru FC vs East Bengal FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194691"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-19T15:26:33.791311+00:00",
       "kind": "match-retry",
       "outcome": "no-change",
@@ -7390,13 +7410,6 @@
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
-    },
-    {
-      "checkedAt": "2026-11-15T21:39:19.930183+00:00",
-      "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": []
     }
   ]
 }

@@ -89,7 +89,7 @@
       "outcome": "ok"
     },
     "streams": {
-      "checkedAt": "2026-12-19T12:22:20.645724+00:00",
+      "checkedAt": "2026-12-19T15:44:45.309335+00:00",
       "outcome": "partial"
     }
   },
@@ -150,13 +150,47 @@
     "194686": "2026-12-17T13:02:43.378898+00:00",
     "194687": "2026-12-19T08:12:29.109555+00:00",
     "194688": "2026-12-19T12:22:20.645724+00:00",
-    "194689": "2026-12-19T15:26:31.985626+00:00",
-    "194691": "2026-12-19T15:26:31.985626+00:00"
+    "194689": "2026-12-19T15:44:45.309335+00:00",
+    "194691": "2026-12-19T15:44:45.309335+00:00"
   },
   "lastCheck": {
-    "checkedAt": "2026-12-19T15:26:31.985626+00:00",
-    "kind": "match-retry",
-    "failures": [],
+    "checkedAt": "2026-12-19T15:44:45.309335+00:00",
+    "kind": "lineup-early",
+    "failures": [
+      "YouTube q31odCjdzVo: ERROR: [youtube] q31odCjdzVo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube 68BKuJP5UNg: ERROR: [youtube] 68BKuJP5UNg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube v5Md055MEQo: ERROR: [youtube] v5Md055MEQo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube MTG0nBl4shk: ERROR: [youtube] MTG0nBl4shk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube X4_IUjmxNNQ: ERROR: [youtube] X4_IUjmxNNQ: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube A-s9HrFOYUg: ERROR: [youtube] A-s9HrFOYUg: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube SxeRmJxI30c: ERROR: [youtube] SxeRmJxI30c: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube UwwIxk0DsfU: ERROR: [youtube] UwwIxk0DsfU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube KVUAljrrIPs: ERROR: [youtube] KVUAljrrIPs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube tdUFnS9v_ws: ERROR: [youtube] tdUFnS9v_ws: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube qg-2RG0C8Ck: ERROR: [youtube] qg-2RG0C8Ck: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube BFg89hcudy4: ERROR: [youtube] BFg89hcudy4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube PshbaHKFSnA: ERROR: [youtube] PshbaHKFSnA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube wtxmWOcBcDo: ERROR: [youtube] wtxmWOcBcDo: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube briFPwg1lTA: ERROR: [youtube] briFPwg1lTA: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube Xf6exBSRGvw: ERROR: [youtube] Xf6exBSRGvw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube JTWVWk4gnXU: ERROR: [youtube] JTWVWk4gnXU: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube PijlGBF_zV4: ERROR: [youtube] PijlGBF_zV4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube dQ6H61GRvTI: ERROR: [youtube] dQ6H61GRvTI: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube ybWT1gaPtJw: ERROR: [youtube] ybWT1gaPtJw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube sZXF1bHiSnY: ERROR: [youtube] sZXF1bHiSnY: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube rU8gyfRF1ig: ERROR: [youtube] rU8gyfRF1ig: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube zaCl5zbZmfc: ERROR: [youtube] zaCl5zbZmfc: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube 5axKMopyqOw: ERROR: [youtube] 5axKMopyqOw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube Dz8xmnFSQJs: ERROR: [youtube] Dz8xmnFSQJs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube mqe2MK5Flw0: ERROR: [youtube] mqe2MK5Flw0: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube xwF77FCduk4: ERROR: [youtube] xwF77FCduk4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube POSwbb7cqEE: ERROR: [youtube] POSwbb7cqEE: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube 76Xm55SAFj4: ERROR: [youtube] 76Xm55SAFj4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube WCpIrGN_dxs: ERROR: [youtube] WCpIrGN_dxs: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube KDvN0-x_IeM: ERROR: [youtube] KDvN0-x_IeM: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube oUfIZcRyKBw: ERROR: [youtube] oUfIZcRyKBw: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem",
+      "YouTube QT3j7GEOoFk: ERROR: [youtube] QT3j7GEOoFk: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem"
+    ],
     "changes": {
       "fixtures": 0,
       "results": 0,
