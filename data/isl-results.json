@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "updatedAt": "2026-12-20T15:59:57.562934+00:00",
+  "updatedAt": "2026-12-20T17:53:37.177799+00:00",
   "matches": [
     {
       "id": "194634",
@@ -40273,7 +40273,7 @@
       "status": "FT",
       "phase": "league",
       "officialStage": "League",
-      "verifiedAt": "2026-12-20T15:59:57.562934+00:00",
+      "verifiedAt": "2026-12-20T17:53:37.177799+00:00",
       "sources": [
         {
           "label": "Indian Super League official match centre",
@@ -40478,12 +40478,12 @@
           "shots": 15,
           "shotsOnTarget": 6,
           "corners": 6,
-          "fouls": 14,
+          "fouls": 17,
           "offsides": 3,
           "yellowCards": 4,
           "redCards": 0,
-          "passes": 357,
-          "passAccuracy": 74,
+          "passes": 363,
+          "passAccuracy": 73,
           "tackles": 6,
           "interceptions": 6,
           "clearances": 11,
@@ -40498,11 +40498,11 @@
           "offsides": 2,
           "yellowCards": 2,
           "redCards": 0,
-          "passes": 390,
+          "passes": 392,
           "passAccuracy": 79,
           "tackles": 14,
           "interceptions": 11,
-          "clearances": 28,
+          "clearances": 31,
           "saves": 6
         }
       },
@@ -40547,7 +40547,7 @@
           "goals": 0,
           "assists": 0,
           "shots": 0,
-          "passes": 62,
+          "passes": 63,
           "tackles": 1,
           "saves": 0
         },
@@ -40657,7 +40657,7 @@
           "goals": 0,
           "assists": 0,
           "shots": 0,
-          "passes": 4,
+          "passes": 6,
           "tackles": 0,
           "saves": 0
         },
@@ -40668,7 +40668,7 @@
           "goals": 0,
           "assists": 0,
           "shots": 1,
-          "passes": 8,
+          "passes": 11,
           "tackles": 0,
           "saves": 0
         },
@@ -40690,7 +40690,7 @@
           "goals": 0,
           "assists": 0,
           "shots": 1,
-          "passes": 62,
+          "passes": 63,
           "tackles": 1,
           "saves": 0
         },
@@ -40701,7 +40701,7 @@
           "goals": 0,
           "assists": 0,
           "shots": 4,
-          "passes": 29,
+          "passes": 30,
           "tackles": 2,
           "saves": 0
         },
@@ -40800,7 +40800,7 @@
           "goals": 0,
           "assists": 0,
           "shots": 0,
-          "passes": 1,
+          "passes": 2,
           "tackles": 0,
           "saves": 0
         },
@@ -40822,7 +40822,7 @@
           "goals": 0,
           "assists": 0,
           "shots": 0,
-          "passes": 5,
+          "passes": 4,
           "tackles": 0,
           "saves": 0
         }
