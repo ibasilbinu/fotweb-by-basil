@@ -7927,11 +7927,11 @@
       "officialStage": "league",
       "broadcast": {
         "url": "https://www.youtube.com/live/MTG0nBl4shk",
-        "title": "LIVE(English): Sporting Club Delhi vs Churchill Brothers SC | MG ISL 2026-27",
+        "title": "FULL REPLAY (English): Sporting Club Delhi vs Churchill Brothers SC (1-2) | MG ISL 2026-27",
         "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
         "language": "English",
-        "status": "scheduled",
-        "verifiedAt": "2026-12-17T22:48:42.043882+00:00"
+        "status": "ended",
+        "verifiedAt": "2026-12-20T15:59:57.562934+00:00"
       },
       "lineups": {
         "home": {
@@ -8351,7 +8351,15 @@
       "phase": "league",
       "label": "Match 60",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/SxeRmJxI30c",
+        "title": "LIVE(English): Mumbai City FC vs Inter Kashi FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-20T15:59:57.562934+00:00"
+      }
     },
     {
       "id": "194696",

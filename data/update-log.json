@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-20T16:00:17.333751+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 1, lineups 0, streams 2. Phase: later-phases. 0 pending; 30 errors. YouTube v5Md055MEQo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube MTG0nBl4shk: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube X4_IUjmxNNQ: Public metada",
+      "links": [
+        {
+          "label": "Sporting Club Delhi vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194692"
+        },
+        {
+          "label": "Odisha FC vs Kerala Blasters FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194693"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-20T15:38:15.595612+00:00",
       "kind": "match-retry",
       "outcome": "updated",
@@ -7451,18 +7471,6 @@
       "outcome": "no-change",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
       "links": []
-    },
-    {
-      "checkedAt": "2026-11-16T22:59:19.485318+00:00",
-      "kind": "lineup-late",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
     }
   ]
 }

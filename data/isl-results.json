@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "updatedAt": "2026-12-20T15:38:13.822326+00:00",
+  "updatedAt": "2026-12-20T15:59:57.562934+00:00",
   "matches": [
     {
       "id": "194634",
@@ -40260,6 +40260,661 @@
           "type": "yellow_card",
           "player": "Nora Fernandes",
           "addedMinute": 5
+        }
+      ]
+    },
+    {
+      "id": "194693",
+      "date": "2026-12-20",
+      "home": "Odisha FC",
+      "away": "Kerala Blasters FC",
+      "homeGoals": 0,
+      "awayGoals": 0,
+      "status": "FT",
+      "phase": "league",
+      "officialStage": "League",
+      "verifiedAt": "2026-12-20T15:59:57.562934+00:00",
+      "sources": [
+        {
+          "label": "Indian Super League official match centre",
+          "url": "https://www.indiansuperleague.com/matchcentre/194693"
+        }
+      ],
+      "matchUrl": "https://www.indiansuperleague.com/matchcentre/194693",
+      "venue": "Kalinga Stadium, Bhubaneswar",
+      "report": "Odisha FC 0–0 Kerala Blasters FC. Full-time; result confirmed by the official ISL match centre.",
+      "lineups": {
+        "home": {
+          "starters": [
+            {
+              "name": "Everton Nascimento de Mendonça",
+              "number": 8
+            },
+            {
+              "name": "Rahul Kannoly Praveen",
+              "number": 10
+            },
+            {
+              "name": "Rahim Ali",
+              "number": 11
+            },
+            {
+              "name": "Manuel Antonio Molina Valero",
+              "number": 12
+            },
+            {
+              "name": "Jeremy Zohminghlua",
+              "number": 23
+            },
+            {
+              "name": "Moirangthem Thoiba Singh",
+              "number": 24
+            },
+            {
+              "name": "Giorgi Aburjania",
+              "number": 29
+            },
+            {
+              "name": "Vanlalzuidika Chhakchhuak",
+              "number": 34
+            },
+            {
+              "name": "Hrithik Tiwari",
+              "number": 55
+            },
+            {
+              "name": "Stephen Eze",
+              "number": 66
+            },
+            {
+              "name": "Nihal Sudeesh",
+              "number": 77
+            }
+          ],
+          "formation": "4-3-3",
+          "substitutes": [
+            {
+              "name": "Lalthathanga Khawlhring",
+              "number": 7,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Suhair Vadakkepeedika",
+              "number": 15,
+              "position": "Forward"
+            },
+            {
+              "name": "Tejas Krishna S",
+              "number": 16,
+              "position": "Defender"
+            },
+            {
+              "name": "Ritwik Kumar Das",
+              "number": 18,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Nandhakumar Sekar",
+              "number": 22,
+              "position": "Forward"
+            },
+            {
+              "name": "K Lalrinfela",
+              "number": 25,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Sachin A Suresh",
+              "number": 31,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Narendra Naik",
+              "number": 39,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Mahmoud Eid",
+              "number": 93,
+              "position": "Forward"
+            }
+          ]
+        },
+        "away": {
+          "starters": [
+            {
+              "name": "Amrinder Ranjit Singh",
+              "number": 1
+            },
+            {
+              "name": "Soraisham Sandeep Singh",
+              "number": 3
+            },
+            {
+              "name": "Freddy Lallawmawma",
+              "number": 6
+            },
+            {
+              "name": "Andre Jay Green",
+              "number": 9
+            },
+            {
+              "name": "Sanan Mohammed K",
+              "number": 11
+            },
+            {
+              "name": "Nebojsa Kosovic",
+              "number": 23
+            },
+            {
+              "name": "Aibanbha Kupar Dohling",
+              "number": 27
+            },
+            {
+              "name": "Fallou Ndiaye",
+              "number": 44
+            },
+            {
+              "name": "Sreekuttan MS",
+              "number": 45
+            },
+            {
+              "name": "Huidrom Naocha Singh",
+              "number": 50
+            },
+            {
+              "name": "Amey Ganesh Ranawade",
+              "number": 55
+            }
+          ],
+          "formation": "4-4-2",
+          "substitutes": [
+            {
+              "name": "Brahmacharimayum Sumit Sharma",
+              "number": 5,
+              "position": "Defender"
+            },
+            {
+              "name": "Thingujam Korou Singh",
+              "number": 7,
+              "position": "Forward"
+            },
+            {
+              "name": "Vibin Mohanan",
+              "number": 8,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Dom Sahil Krishe de Noronha Tavora",
+              "number": 15,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Arsh Anwer Shaikh",
+              "number": 31,
+              "position": "Goalkeeper"
+            },
+            {
+              "name": "Bikash Yumnam",
+              "number": 33,
+              "position": "Defender"
+            },
+            {
+              "name": "Ramhlunchhunga",
+              "number": 46,
+              "position": "Midfielder"
+            },
+            {
+              "name": "Ebindas Yesudasan",
+              "number": 47,
+              "position": "Midfielder"
+            }
+          ]
+        }
+      },
+      "stats": {
+        "home": {
+          "possession": 49,
+          "shots": 15,
+          "shotsOnTarget": 6,
+          "corners": 6,
+          "fouls": 14,
+          "offsides": 3,
+          "yellowCards": 4,
+          "redCards": 0,
+          "passes": 357,
+          "passAccuracy": 74,
+          "tackles": 6,
+          "interceptions": 6,
+          "clearances": 11,
+          "saves": 3
+        },
+        "away": {
+          "possession": 51,
+          "shots": 10,
+          "shotsOnTarget": 3,
+          "corners": 5,
+          "fouls": 14,
+          "offsides": 2,
+          "yellowCards": 2,
+          "redCards": 0,
+          "passes": 390,
+          "passAccuracy": 79,
+          "tackles": 14,
+          "interceptions": 11,
+          "clearances": 28,
+          "saves": 6
+        }
+      },
+      "players": [
+        {
+          "name": "Everton Nascimento de Mendonça",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 3,
+          "passes": 7,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Rahul Kannoly Praveen",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 2,
+          "passes": 24,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Rahim Ali",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 4,
+          "passes": 20,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Manuel Antonio Molina Valero",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 62,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Jeremy Zohminghlua",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 28,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Moirangthem Thoiba Singh",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 40,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Giorgi Aburjania",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 2,
+          "passes": 39,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Vanlalzuidika Chhakchhuak",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 32,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Hrithik Tiwari",
+          "side": "home",
+          "position": "Goalkeeper",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 28,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Stephen Eze",
+          "side": "home",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 2,
+          "passes": 45,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Nihal Sudeesh",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 14,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Ritwik Kumar Das",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 0,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Nandhakumar Sekar",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 6,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "K Lalrinfela",
+          "side": "home",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 4,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Mahmoud Eid",
+          "side": "home",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 8,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Amrinder Ranjit Singh",
+          "side": "away",
+          "position": "Goalkeeper",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 24,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Soraisham Sandeep Singh",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 62,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Freddy Lallawmawma",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 4,
+          "passes": 29,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Andre Jay Green",
+          "side": "away",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 13,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Sanan Mohammed K",
+          "side": "away",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 2,
+          "passes": 15,
+          "tackles": 3,
+          "saves": 0
+        },
+        {
+          "name": "Nebojsa Kosovic",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 37,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Aibanbha Kupar Dohling",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 42,
+          "tackles": 3,
+          "saves": 0
+        },
+        {
+          "name": "Fallou Ndiaye",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 62,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Sreekuttan MS",
+          "side": "away",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 9,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Huidrom Naocha Singh",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 56,
+          "tackles": 2,
+          "saves": 0
+        },
+        {
+          "name": "Amey Ganesh Ranawade",
+          "side": "away",
+          "position": "Defender",
+          "goals": 0,
+          "assists": 0,
+          "shots": 1,
+          "passes": 28,
+          "tackles": 1,
+          "saves": 0
+        },
+        {
+          "name": "Thingujam Korou Singh",
+          "side": "away",
+          "position": "Forward",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 1,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Vibin Mohanan",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 7,
+          "tackles": 0,
+          "saves": 0
+        },
+        {
+          "name": "Ebindas Yesudasan",
+          "side": "away",
+          "position": "Midfielder",
+          "goals": 0,
+          "assists": 0,
+          "shots": 0,
+          "passes": 5,
+          "tackles": 0,
+          "saves": 0
+        }
+      ],
+      "events": [
+        {
+          "minute": 54,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Vibin Mohanan",
+          "playerOut": "Sreekuttan MS"
+        },
+        {
+          "minute": 57,
+          "side": "away",
+          "type": "yellow_card",
+          "player": "Amey Ganesh Ranawade"
+        },
+        {
+          "minute": 66,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Mahmoud Eid",
+          "playerOut": "Everton Nascimento de Mendonça"
+        },
+        {
+          "minute": 66,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Nandhakumar Sekar",
+          "playerOut": "Nihal Sudeesh"
+        },
+        {
+          "minute": 67,
+          "side": "home",
+          "type": "yellow_card",
+          "player": "Nandhakumar Sekar"
+        },
+        {
+          "minute": 71,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Ebindas Yesudasan",
+          "playerOut": "Sanan Mohammed K"
+        },
+        {
+          "minute": 72,
+          "side": "home",
+          "type": "yellow_card",
+          "player": "Moirangthem Thoiba Singh"
+        },
+        {
+          "minute": 83,
+          "side": "away",
+          "type": "substitution",
+          "playerIn": "Thingujam Korou Singh",
+          "playerOut": "Andre Jay Green"
+        },
+        {
+          "minute": 87,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "K Lalrinfela",
+          "playerOut": "Rahul Kannoly Praveen"
+        },
+        {
+          "minute": 89,
+          "side": "home",
+          "type": "yellow_card",
+          "player": "Stephen Eze"
+        },
+        {
+          "minute": 90,
+          "side": "home",
+          "type": "yellow_card",
+          "player": "Jeremy Zohminghlua",
+          "addedMinute": 5
+        },
+        {
+          "minute": 90,
+          "side": "home",
+          "type": "substitution",
+          "playerIn": "Ritwik Kumar Das",
+          "playerOut": "Rahim Ali",
+          "addedMinute": 6
+        },
+        {
+          "minute": 90,
+          "side": "away",
+          "type": "yellow_card",
+          "player": "Fallou Ndiaye",
+          "addedMinute": 6
         }
       ]
     }
