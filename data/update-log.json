@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-21T21:50:30.127927+00:00",
+      "kind": "post-match-early",
+      "outcome": "no-change",
+      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Sporting Club Delhi vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194692"
+        },
+        {
+          "label": "Odisha FC vs Kerala Blasters FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194693"
+        },
+        {
+          "label": "Mumbai City FC vs Inter Kashi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194694"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-21T21:48:33.379790+00:00",
       "kind": "lineup-late",
       "outcome": "partial",
@@ -7571,13 +7591,6 @@
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
-    },
-    {
-      "checkedAt": "2026-11-17T21:54:13.115202+00:00",
-      "kind": "post-match-early",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": []
     }
   ]
 }
