@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-21T20:07:53.119620+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 31 errors. YouTube SxeRmJxI30c: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube v5Md055MEQo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube MTG0nBl4shk: Public metada",
+      "links": [
+        {
+          "label": "Sporting Club Delhi vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194692"
+        },
+        {
+          "label": "Odisha FC vs Kerala Blasters FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194693"
+        },
+        {
+          "label": "Mumbai City FC vs Inter Kashi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194694"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-21T19:46:17.737004+00:00",
       "kind": "match-retry",
       "outcome": "no-change",
@@ -7534,18 +7558,6 @@
     {
       "checkedAt": "2026-11-17T21:51:53.506639+00:00",
       "kind": "lineup-late",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-17T19:41:01.468942+00:00",
-      "kind": "lineup-early",
       "outcome": "no-change",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: phase-one. 0 pending; 0 errors.",
       "links": [
