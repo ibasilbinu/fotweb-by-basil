@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-21T09:17:19.581019+00:00",
+      "kind": "morning",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 30 errors. YouTube v5Md055MEQo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube MTG0nBl4shk: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube X4_IUjmxNNQ: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Sporting Club Delhi vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194692"
+        },
+        {
+          "label": "Odisha FC vs Kerala Blasters FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194693"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-21T08:53:18.025276+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -7503,22 +7527,6 @@
         {
           "label": "Legacy official match centre 194690",
           "url": "https://www.indiansuperleague.com/matchcentre/194690"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-17T14:23:50.833432+00:00",
-      "kind": "hourly",
-      "outcome": "partial",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 6. Phase: phase-one. 0 pending; 1 errors. Fixture 194671: Fixture clubs changed; retained verified identity",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
     }
