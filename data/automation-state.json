@@ -85,11 +85,11 @@
   "phaseOneLastKickoff": "2027-01-17T19:30+05:30",
   "sources": {
     "fixtures": {
-      "checkedAt": "2026-12-21T09:17:01.528438+00:00",
+      "checkedAt": "2026-12-21T18:56:29.478942+00:00",
       "outcome": "ok"
     },
     "streams": {
-      "checkedAt": "2026-12-21T09:17:01.528438+00:00",
+      "checkedAt": "2026-12-21T18:56:29.478942+00:00",
       "outcome": "partial"
     }
   },
@@ -152,17 +152,19 @@
     "194688": "2026-12-19T12:22:20.645724+00:00",
     "194689": "2026-12-20T08:28:44.002888+00:00",
     "194691": "2026-12-20T13:18:34.636395+00:00",
-    "194692": "2026-12-21T09:17:01.528438+00:00",
-    "194693": "2026-12-21T09:17:01.528438+00:00"
+    "194692": "2026-12-21T18:56:29.478942+00:00",
+    "194693": "2026-12-21T18:56:29.478942+00:00",
+    "194694": "2026-12-21T18:56:29.478942+00:00"
   },
   "lastCheck": {
-    "checkedAt": "2026-12-21T09:17:01.528438+00:00",
-    "kind": "morning",
+    "checkedAt": "2026-12-21T18:56:29.478942+00:00",
+    "kind": "hourly",
     "failures": [
+      "YouTube SxeRmJxI30c: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube v5Md055MEQo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube MTG0nBl4shk: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube X4_IUjmxNNQ: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
-      "YouTube A-s9HrFOYUg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
+      "YouTube A-s9HrFOYUg: Scheduled stream start is not available yet",
       "YouTube UwwIxk0DsfU: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube KVUAljrrIPs: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube tdUFnS9v_ws: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
@@ -192,9 +194,9 @@
     ],
     "changes": {
       "fixtures": 0,
-      "results": 0,
+      "results": 1,
       "lineups": 0,
-      "streams": 0
+      "streams": 1
     }
   }
 }
