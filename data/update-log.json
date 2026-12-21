@@ -3,6 +3,30 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-21T08:53:18.025276+00:00",
+      "kind": "hourly",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 30 errors. YouTube v5Md055MEQo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube MTG0nBl4shk: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube X4_IUjmxNNQ: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Sporting Club Delhi vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194692"
+        },
+        {
+          "label": "Odisha FC vs Kerala Blasters FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194693"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-21T02:03:35.812884+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -7495,18 +7519,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-17T13:47:00.594Z",
-      "kind": "post-match-early",
-      "outcome": "no-change",
-      "summary": "No 17:00 IST ISL fixture is listed for 2026-11-17; the official schedule next lists 20 Nov. 0 match centres due; 0 results changed; 0 pending.",
-      "links": [
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
         }
       ]
     }
