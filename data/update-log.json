@@ -3,6 +3,38 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-22T17:54:07.333350+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "5 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 33 errors. YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metada",
+      "links": [
+        {
+          "label": "FC Goa vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194697"
+        },
+        {
+          "label": "Sporting Club Delhi vs Churchill Brothers",
+          "url": "https://www.indiansuperleague.com/matchcentre/194692"
+        },
+        {
+          "label": "Odisha FC vs Kerala Blasters FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194693"
+        },
+        {
+          "label": "Mumbai City FC vs Inter Kashi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194694"
+        },
+        {
+          "label": "Bengaluru FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194696"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-22T17:29:25.446718+00:00",
       "kind": "match-retry",
       "outcome": "no-change",
@@ -7651,22 +7683,6 @@
         {
           "label": "Latest successful importer #217",
           "url": "https://github.com/ibasilbinu/fotweb-by-basil/actions/runs/44224600451"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-18T12:09:50.531554+00:00",
-      "kind": "hourly",
-      "outcome": "partial",
-      "summary": "0 match centres checked; updates: fixtures 55, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 26 errors. YouTube TXFuTctMNss: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Pk5JUphLm5o: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube tYRs4yoQGpo: Public metad",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
     }
