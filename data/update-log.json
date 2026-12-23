@@ -3,6 +3,34 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-23T17:16:46.922858+00:00",
+      "kind": "hourly",
+      "outcome": "partial",
+      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 33 errors. YouTube q31odCjdzVo: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: HTTP Error 429: Too Many Requests; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metadata: HTTP",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Mumbai City FC vs Inter Kashi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194694"
+        },
+        {
+          "label": "Bengaluru FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194696"
+        },
+        {
+          "label": "FC Goa vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194697"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-23T17:10:37.135732+00:00",
       "kind": "match-retry",
       "outcome": "no-change",
@@ -7821,13 +7849,6 @@
     {
       "checkedAt": "2026-11-19T00:46:50.677530+00:00",
       "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
-      "links": []
-    },
-    {
-      "checkedAt": "2026-11-18T22:56:03.947865+00:00",
-      "kind": "post-match-late",
       "outcome": "no-change",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
       "links": []
