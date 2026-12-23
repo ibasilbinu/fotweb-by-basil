@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-23T19:42:05.274527+00:00",
+      "kind": "post-match-early",
+      "outcome": "no-change",
+      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Mumbai City FC vs Inter Kashi",
+          "url": "https://www.indiansuperleague.com/matchcentre/194694"
+        },
+        {
+          "label": "Bengaluru FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194696"
+        },
+        {
+          "label": "FC Goa vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194697"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-23T19:40:52.305826+00:00",
       "kind": "lineup-late",
       "outcome": "partial",
@@ -7846,13 +7866,6 @@
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
-    },
-    {
-      "checkedAt": "2026-11-19T02:50:00.542867+00:00",
-      "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
-      "links": []
     }
   ]
 }
