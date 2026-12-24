@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-24T19:38:23.208360+00:00",
+      "kind": "lineup-late",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 31 errors. YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metada",
+      "links": [
+        {
+          "label": "Bengaluru FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194696"
+        },
+        {
+          "label": "FC Goa vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194697"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-24T18:44:05.885428+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -7922,18 +7942,6 @@
           "label": "Official ISL fixture discovery",
           "url": "https://www.indiansuperleague.com/schedule-fixtures"
         },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-19T19:25:51.857288+00:00",
-      "kind": "lineup-early",
-      "outcome": "partial",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 33 errors. YouTube TXFuTctMNss: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube iQEyDUAbJUA: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Pk5JUphLm5o: Public metada",
-      "links": [
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
