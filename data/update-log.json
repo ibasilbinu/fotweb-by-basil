@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-24T19:39:44.007316+00:00",
+      "kind": "post-match-early",
+      "outcome": "no-change",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Bengaluru FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194696"
+        },
+        {
+          "label": "FC Goa vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194697"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-24T19:38:23.208360+00:00",
       "kind": "lineup-late",
       "outcome": "partial",
@@ -7926,22 +7942,6 @@
       "outcome": "partial",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 33 errors. YouTube TXFuTctMNss: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube iQEyDUAbJUA: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube Pk5JUphLm5o: Public metada",
       "links": [
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-19T21:36:30.232014+00:00",
-      "kind": "hourly",
-      "outcome": "partial",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 39 errors. YouTube 76Xm55SAFj4: ERROR: [youtube] 76Xm55SAFj4: Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue tem; YouTube WCpIrGN_dxs: ERROR: [youtube] WCpIrGN_dxs: Failed to extract any pl",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
