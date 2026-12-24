@@ -3,6 +3,26 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-24T17:36:32.592050+00:00",
+      "kind": "lineup-early",
+      "outcome": "partial",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 33 errors. YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metada",
+      "links": [
+        {
+          "label": "Bengaluru FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194696"
+        },
+        {
+          "label": "FC Goa vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194697"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-24T17:09:57.267397+00:00",
       "kind": "match-retry",
       "outcome": "no-change",
@@ -7902,22 +7922,6 @@
       "outcome": "no-change",
       "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
       "links": []
-    },
-    {
-      "checkedAt": "2026-11-19T21:51:58.818+05:30",
-      "kind": "post-match-late",
-      "outcome": "no-change",
-      "summary": "No 19:30 IST ISL kickoff was scheduled for 19 Nov 2026. The latest official ISL schedule check and current AIFF fixture listing agree that the next matchday is 20 Nov. 0 match centres due; 0 results due; 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official AIFF ISL fixtures and results",
-          "url": "https://www.the-aiff.com/competitions/isl"
-        },
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        }
-      ]
     }
   ]
 }
