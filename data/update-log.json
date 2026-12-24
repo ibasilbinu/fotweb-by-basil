@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-24T17:09:57.267397+00:00",
+      "kind": "match-retry",
+      "outcome": "no-change",
+      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": [
+        {
+          "label": "Bengaluru FC vs Punjab FC",
+          "url": "https://www.indiansuperleague.com/matchcentre/194696"
+        },
+        {
+          "label": "FC Goa vs Mohun Bagan Super Giant",
+          "url": "https://www.indiansuperleague.com/matchcentre/194697"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-24T11:28:49.215264+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -7897,18 +7913,6 @@
           "label": "Official AIFF ISL fixtures and results",
           "url": "https://www.the-aiff.com/competitions/isl"
         },
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-19T19:14:35+05:30",
-      "kind": "post-match-early",
-      "outcome": "partial",
-      "summary": "No 17:00 IST fixture is scheduled for 19 Nov 2026, so no final result or match-centre check was due. Official 2026-27 schedule was accessible. Local importer checkout failed: Could not resolve host: github.com; no football data changed.",
-      "links": [
         {
           "label": "Official ISL 2026-27 fixture schedule",
           "url": "https://www.indiansuperleague.com/schedule-fixtures"
