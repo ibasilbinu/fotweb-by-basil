@@ -3,6 +3,13 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-25T19:27:26.710684+00:00",
+      "kind": "post-match-early",
+      "outcome": "no-change",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": []
+    },
+    {
       "checkedAt": "2026-12-25T19:25:25.515749+00:00",
       "kind": "lineup-late",
       "outcome": "partial",
@@ -7939,30 +7946,6 @@
         {
           "label": "Official ISL match centre 194662",
           "url": "https://www.indiansuperleague.com/matchcentre/194662"
-        },
-        {
-          "label": "Official ISL fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-20T19:04:49+05:30",
-      "kind": "lineup-late",
-      "outcome": "partial",
-      "summary": "1 official ISL match centre checked for 20 Nov 2026 19:30 IST Bengaluru FC vs Mumbai City FC; Bengaluru FC's 4-3-3 XI and nine substitutes published from the match centre; Mumbai City FC XI remains pending. Official YouTube /streams returned only the stale 2024 footer and saved watch page QT3j7GEOoFk returned DisabledError. 1 pending; 2 source errors.",
-      "links": [
-        {
-          "label": "Official ISL match centre 194663",
-          "url": "https://www.indiansuperleague.com/matchcentre/194663"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        },
-        {
-          "label": "Saved scheduled stream 194663",
-          "url": "https://www.youtube.com/watch?v=QT3j7GEOoFk"
         },
         {
           "label": "Official ISL fixture schedule",
