@@ -3,6 +3,13 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-26T20:05:47.271939+00:00",
+      "kind": "post-match-late",
+      "outcome": "no-change",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": []
+    },
+    {
       "checkedAt": "2026-12-26T18:21:38.634750+00:00",
       "kind": "post-match-early",
       "outcome": "no-change",
@@ -7850,22 +7857,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-21T02:32:16.445647+00:00",
-      "kind": "match-retry",
-      "outcome": "no-change",
-      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "East Bengal FC vs Sporting Club Delhi",
-          "url": "https://www.indiansuperleague.com/matchcentre/194662"
-        },
-        {
-          "label": "Bengaluru FC vs Mumbai City FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194663"
         }
       ]
     }
