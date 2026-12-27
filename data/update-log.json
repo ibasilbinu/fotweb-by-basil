@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-27T08:49:31.931965+00:00",
+      "kind": "hourly",
+      "outcome": "partial",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 33 errors. YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-27T01:30:06.125188+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -7800,30 +7816,6 @@
         {
           "label": "Official ISL fixture schedule",
           "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-21T19:09:30+05:30",
-      "kind": "lineup-late",
-      "outcome": "partial",
-      "summary": "2 official match centres checked; results 1 (194664: Chennaiyin FC 1–1 Punjab FC FT); lineups 1 (NorthEast United FC 194665, 3-5-2); FC Goa XI pending. Fixture/stream changes 0. YouTube Live listing showed stale © 2024 footer; saved watch page returned DisabledError.",
-      "links": [
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Chennaiyin FC vs Punjab FC — official match centre",
-          "url": "https://www.indiansuperleague.com/matchcentre/194664"
-        },
-        {
-          "label": "NorthEast United FC vs FC Goa — official match centre",
-          "url": "https://www.indiansuperleague.com/matchcentre/194665"
-        },
-        {
-          "label": "Official ISL YouTube Live/Upcoming listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
     }
