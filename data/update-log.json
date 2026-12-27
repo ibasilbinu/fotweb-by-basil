@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-27T01:30:06.125188+00:00",
+      "kind": "hourly",
+      "outcome": "partial",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 32 errors. YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-26T21:49:20.367525+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -7804,26 +7820,6 @@
         {
           "label": "NorthEast United FC vs FC Goa — official match centre",
           "url": "https://www.indiansuperleague.com/matchcentre/194665"
-        },
-        {
-          "label": "Official ISL YouTube Live/Upcoming listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-21T11:07:49+00:00",
-      "kind": "lineup-early",
-      "outcome": "partial",
-      "summary": "1 official match centre checked (194664); both full 11-player XIs were already saved from its official match-centre payload at 16:30 IST. No new data changes; 0 pending. YouTube Live/Upcoming unavailable: streams page showed a stale 2024 footer; channel-ID streams/live and the saved watch page returned DisabledError.",
-      "links": [
-        {
-          "label": "Chennaiyin FC vs Punjab FC — official match centre",
-          "url": "https://www.indiansuperleague.com/matchcentre/194664"
-        },
-        {
-          "label": "Official ISL 2026-27 fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
         },
         {
           "label": "Official ISL YouTube Live/Upcoming listing",
