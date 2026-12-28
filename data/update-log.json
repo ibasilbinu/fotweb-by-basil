@@ -3,6 +3,13 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-28T20:43:40.834552+00:00",
+      "kind": "match-retry",
+      "outcome": "no-change",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": []
+    },
+    {
       "checkedAt": "2026-12-28T19:00:28.704805+00:00",
       "kind": "hourly",
       "outcome": "partial",
@@ -7603,38 +7610,6 @@
         },
         {
           "label": "Saved Match 33 video metadata",
-          "url": "https://www.youtube.com/watch?v=WCpIrGN_dxs"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-22T11:07:51.462Z",
-      "kind": "lineup-early",
-      "outcome": "partial",
-      "summary": "Official 2026-27 schedule review: no 17:00 IST fixture today. Today's match is Churchill Brothers SC vs Mohun Bagan Super Giant (Match 33; saved kickoff 19:30 IST, fixture 194666). No XI due or pending. Direct schedule open timed out; YouTube Live/Upcoming was footer-only and video metadata returned DisabledError; existing English link retained.",
-      "links": [
-        {
-          "label": "Official ISL fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Official Mohun Bagan fixture listing",
-          "url": "https://www.indiansuperleague.com/clubs/1874-atk-mohun-bagan-profile"
-        },
-        {
-          "label": "Churchill Brothers vs Mohun Bagan match centre",
-          "url": "https://www.indiansuperleague.com/matchcentre/194666"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        },
-        {
-          "label": "Saved English stream for Match 33",
-          "url": "https://www.youtube.com/live/WCpIrGN_dxs"
-        },
-        {
-          "label": "YouTube video metadata page",
           "url": "https://www.youtube.com/watch?v=WCpIrGN_dxs"
         }
       ]
