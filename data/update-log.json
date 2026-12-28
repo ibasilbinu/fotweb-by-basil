@@ -3,6 +3,18 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-28T23:29:34.771036+00:00",
+      "kind": "lineup-late",
+      "outcome": "partial",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 33 errors. YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metada",
+      "links": [
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-28T21:25:08.930886+00:00",
       "kind": "lineup-early",
       "outcome": "partial",
@@ -7583,22 +7595,6 @@
         {
           "label": "Official ISL YouTube Live listing",
           "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-22T13:47:42+00:00",
-      "kind": "post-match-early",
-      "outcome": "partial",
-      "summary": "Official schedule: no 17:00 IST fixture today. Match 33 is Churchill Brothers SC vs Mohun Bagan Super Giant at 19:30 IST; no FT result was due. Match-centre view showed squad only, not a confirmed XI; XI 194666 remains pending.",
-      "links": [
-        {
-          "label": "Official ISL fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "Churchill Brothers vs Mohun Bagan match centre",
-          "url": "https://www.indiansuperleague.com/matchcentre/194666"
         }
       ]
     }
