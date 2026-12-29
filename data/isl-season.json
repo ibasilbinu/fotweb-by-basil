@@ -8411,7 +8411,15 @@
       "phase": "league",
       "label": "Match 64",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/RKmx8wJoSNU",
+        "title": "LIVE(English): East Bengal FC vs Odisha FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-29T09:47:11.363497+00:00"
+      }
     },
     {
       "id": "194699",
@@ -8423,7 +8431,15 @@
       "phase": "league",
       "label": "Match 65",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "officialStage": "league"
+      "officialStage": "league",
+      "broadcast": {
+        "url": "https://www.youtube.com/live/_FtVXVCxrvk",
+        "title": "LIVE(English): Bengaluru FC vs Kerala Blasters FC | MG ISL 2026-27",
+        "channelUrl": "https://www.youtube.com/@IndianSuperLeague",
+        "language": "English",
+        "status": "scheduled",
+        "verifiedAt": "2026-12-29T09:47:11.363497+00:00"
+      }
     },
     {
       "id": "194700",
