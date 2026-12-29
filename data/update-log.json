@@ -3,6 +3,13 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-29T00:36:45.911411+00:00",
+      "kind": "post-match-late",
+      "outcome": "no-change",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": []
+    },
+    {
       "checkedAt": "2026-12-28T23:30:20.676332+00:00",
       "kind": "post-match-early",
       "outcome": "no-change",
@@ -7550,22 +7557,6 @@
         {
           "label": "NorthEast United FC vs FC Goa",
           "url": "https://www.indiansuperleague.com/matchcentre/194665"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-22T21:50:17+05:30",
-      "kind": "post-match-late",
-      "outcome": "partial",
-      "summary": "1 match centre checked; updates: fixtures 0, results 1, lineups 0, streams 0. Phase: later-phases. 0 pending; 1 source warning. Churchill Brothers 1–2 Mohun Bagan Super Giant (FT) confirmed at the official match centre; the schedule widget still showed 0–2 at 83′ and remains under retry.",
-      "links": [
-        {
-          "label": "Churchill Brothers vs Mohun Bagan match centre",
-          "url": "https://www.indiansuperleague.com/matchcentre/194666"
-        },
-        {
-          "label": "Official ISL fixture schedule",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
         }
       ]
     }
