@@ -3,7 +3,7 @@
   "season": "2026-27",
   "competition": "Indian Super League",
   "scheduleScope": "Published fixtures · all announced phases",
-  "verifiedAt": "2026-11-25T11:29:30.696250+00:00",
+  "verifiedAt": "2026-12-29T18:49:28.666389+00:00",
   "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
   "standingsSourceUrl": "https://www.indiansuperleague.com/standings",
   "teams": [
@@ -8406,7 +8406,7 @@
       "homeId": "1102",
       "awayId": "1499",
       "kickoff": "2027-01-03T17:00+05:30",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata",
+      "venue": "Kishore Bharati Krirangan, Kolkata",
       "status": "NS",
       "phase": "league",
       "label": "Match 64",
@@ -8925,25 +8925,13 @@
       "id": "194815",
       "homeId": "505",
       "awayId": "656",
-      "kickoff": "2027-02-21T17:00+05:30",
+      "kickoff": "2027-02-21T19:30+05:30",
       "status": "NS",
       "phase": "league",
       "officialStage": "league",
       "label": "Match 106",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
       "venue": "Jawaharlal Nehru Stadium, Chennai"
-    },
-    {
-      "id": "194816",
-      "homeId": "496",
-      "awayId": "1101",
-      "kickoff": "2027-02-21T19:30+05:30",
-      "status": "NS",
-      "phase": "league",
-      "officialStage": "league",
-      "label": "Match 107",
-      "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "venue": "Atal Stadium, Bambolim"
     },
     {
       "id": "194817",
@@ -8970,6 +8958,18 @@
       "venue": "Mumbai Football Arena, Mumbai"
     },
     {
+      "id": "194816",
+      "homeId": "496",
+      "awayId": "1101",
+      "kickoff": "2027-02-26T19:30+05:30",
+      "status": "NS",
+      "phase": "league",
+      "officialStage": "league",
+      "label": "Match 107",
+      "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
+      "venue": "Pandit Jawaharlal Nehru Stadium, Goa"
+    },
+    {
       "id": "194819",
       "homeId": "1499",
       "awayId": "1252",
@@ -8982,16 +8982,16 @@
       "venue": "Kalinga Stadium, Bhubaneswar"
     },
     {
-      "id": "194820",
-      "homeId": "656",
-      "awayId": "496",
+      "id": "194822",
+      "homeId": "1874",
+      "awayId": "1102",
       "kickoff": "2027-02-27T19:30+05:30",
       "status": "NS",
       "phase": "league",
       "officialStage": "league",
-      "label": "Match 111",
+      "label": "Match 113",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "venue": "Sree Kanteerava Stadium, Bengaluru"
+      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata"
     },
     {
       "id": "194821",
@@ -9006,16 +9006,16 @@
       "venue": "Jawaharlal Nehru Stadium, Kochi"
     },
     {
-      "id": "194822",
-      "homeId": "1874",
-      "awayId": "1102",
+      "id": "194820",
+      "homeId": "656",
+      "awayId": "496",
       "kickoff": "2027-02-28T19:30+05:30",
       "status": "NS",
       "phase": "league",
       "officialStage": "league",
-      "label": "Match 113",
+      "label": "Match 111",
       "sourceUrl": "https://www.indiansuperleague.com/schedule-fixtures",
-      "venue": "Vivekananda Yuba Bharati Krirangan, Kolkata"
+      "venue": "Sree Kanteerava Stadium, Bengaluru"
     },
     {
       "id": "194823",
