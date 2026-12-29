@@ -3,6 +3,13 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-29T20:57:35.463031+00:00",
+      "kind": "post-match-early",
+      "outcome": "no-change",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": []
+    },
+    {
       "checkedAt": "2026-12-29T20:55:52.048048+00:00",
       "kind": "lineup-late",
       "outcome": "partial",
@@ -7420,22 +7427,6 @@
         {
           "label": "Churchill Brothers vs Mohun Bagan Super Giant",
           "url": "https://www.indiansuperleague.com/matchcentre/194666"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-23T08:13:47+05:30",
-      "kind": "morning",
-      "outcome": "partial",
-      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 1 errors. YouTube: official Live/Upcoming page returned only the footer; watch-page metadata request returned DisabledError. 121 of 122 future fixtures still lack verified English streams.",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
         },
         {
           "label": "Official ISL YouTube Live listing",
