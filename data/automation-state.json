@@ -159,8 +159,8 @@
     "194697": "2026-12-25T13:45:37.126774+00:00"
   },
   "lastCheck": {
-    "checkedAt": "2026-12-29T20:57:35.462665+00:00",
-    "kind": "post-match-early",
+    "checkedAt": "2026-12-29T22:11:58.021411+00:00",
+    "kind": "post-match-late",
     "failures": [],
     "changes": {
       "fixtures": 0,
