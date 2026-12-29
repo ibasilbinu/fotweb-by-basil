@@ -89,7 +89,7 @@
       "outcome": "ok"
     },
     "streams": {
-      "checkedAt": "2026-12-29T18:49:28.666389+00:00",
+      "checkedAt": "2026-12-29T20:55:36.516476+00:00",
       "outcome": "partial"
     }
   },
@@ -159,8 +159,8 @@
     "194697": "2026-12-25T13:45:37.126774+00:00"
   },
   "lastCheck": {
-    "checkedAt": "2026-12-29T18:49:28.666389+00:00",
-    "kind": "hourly",
+    "checkedAt": "2026-12-29T20:55:36.516476+00:00",
+    "kind": "lineup-late",
     "failures": [
       "YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
       "YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity",
@@ -195,7 +195,7 @@
       "YouTube KDvN0-x_IeM: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity"
     ],
     "changes": {
-      "fixtures": 5,
+      "fixtures": 0,
       "results": 0,
       "lineups": 0,
       "streams": 0
