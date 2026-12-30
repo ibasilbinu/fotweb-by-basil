@@ -3,6 +3,13 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-30T22:01:51.636575+00:00",
+      "kind": "post-match-late",
+      "outcome": "no-change",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": []
+    },
+    {
       "checkedAt": "2026-12-30T20:26:17.977393+00:00",
       "kind": "post-match-early",
       "outcome": "no-change",
@@ -7257,26 +7264,6 @@
     {
       "checkedAt": "2026-11-24T02:53:24.203282+00:00",
       "kind": "post-match-late",
-      "outcome": "no-change",
-      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Chennaiyin FC vs Punjab FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194664"
-        },
-        {
-          "label": "NorthEast United FC vs FC Goa",
-          "url": "https://www.indiansuperleague.com/matchcentre/194665"
-        },
-        {
-          "label": "Churchill Brothers vs Mohun Bagan Super Giant",
-          "url": "https://www.indiansuperleague.com/matchcentre/194666"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-24T01:12:07.259049+00:00",
-      "kind": "post-match-early",
       "outcome": "no-change",
       "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
       "links": [
