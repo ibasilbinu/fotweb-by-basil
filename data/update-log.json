@@ -3,6 +3,18 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-30T20:23:59.075255+00:00",
+      "kind": "lineup-late",
+      "outcome": "partial",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 31 errors. YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metada",
+      "links": [
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-30T18:20:24.473755+00:00",
       "kind": "lineup-early",
       "outcome": "partial",
@@ -7281,34 +7293,6 @@
       "outcome": "partial",
       "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 39 errors. YouTube 76Xm55SAFj4: Scheduled stream start is not available yet; YouTube WCpIrGN_dxs: Scheduled stream start is not available yet; YouTube KDvN0-x_IeM: Scheduled stream start is not available yet; YouTube oUfIZcRyKBw: Scheduled stream start is not available yet; YouTube QT3j7G",
       "links": [
-        {
-          "label": "Chennaiyin FC vs Punjab FC",
-          "url": "https://www.indiansuperleague.com/matchcentre/194664"
-        },
-        {
-          "label": "NorthEast United FC vs FC Goa",
-          "url": "https://www.indiansuperleague.com/matchcentre/194665"
-        },
-        {
-          "label": "Churchill Brothers vs Mohun Bagan Super Giant",
-          "url": "https://www.indiansuperleague.com/matchcentre/194666"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-24T00:51:00.153969+00:00",
-      "kind": "hourly",
-      "outcome": "no-change",
-      "summary": "3 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
         {
           "label": "Chennaiyin FC vs Punjab FC",
           "url": "https://www.indiansuperleague.com/matchcentre/194664"
