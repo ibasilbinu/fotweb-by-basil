@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-31T02:41:58.025503+00:00",
+      "kind": "hourly",
+      "outcome": "partial",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 31 errors. YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-30T22:55:14.068495+00:00",
       "kind": "match-retry",
       "outcome": "no-change",
@@ -7229,30 +7245,6 @@
         {
           "label": "Churchill Brothers vs Mohun Bagan Super Giant",
           "url": "https://www.indiansuperleague.com/matchcentre/194666"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-24T12:43:13.173511+00:00",
-      "kind": "morning",
-      "outcome": "partial",
-      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 5. Phase: later-phases. 0 pending; 33 errors. YouTube WCpIrGN_dxs: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube KDvN0-x_IeM: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube oUfIZcRyKBw: Public metada",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "NorthEast United FC vs FC Goa",
-          "url": "https://www.indiansuperleague.com/matchcentre/194665"
-        },
-        {
-          "label": "Churchill Brothers vs Mohun Bagan Super Giant",
-          "url": "https://www.indiansuperleague.com/matchcentre/194666"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
     }
