@@ -3,6 +3,22 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2026-12-31T10:53:52.378430+00:00",
+      "kind": "hourly",
+      "outcome": "partial",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 31 errors. YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metada",
+      "links": [
+        {
+          "label": "Official ISL fixture discovery",
+          "url": "https://www.indiansuperleague.com/schedule-fixtures"
+        },
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2026-12-31T09:38:46.815974+00:00",
       "kind": "morning",
       "outcome": "partial",
@@ -7214,26 +7230,6 @@
           "label": "Official ISL fixture discovery",
           "url": "https://www.indiansuperleague.com/schedule-fixtures"
         },
-        {
-          "label": "Churchill Brothers vs Mohun Bagan Super Giant",
-          "url": "https://www.indiansuperleague.com/matchcentre/194666"
-        },
-        {
-          "label": "NorthEast United FC vs Sporting Club Delhi",
-          "url": "https://www.indiansuperleague.com/matchcentre/194667"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-24T21:02:48.039516+00:00",
-      "kind": "lineup-early",
-      "outcome": "partial",
-      "summary": "2 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 1. Phase: later-phases. 0 pending; 39 errors. YouTube 5axKMopyqOw: Scheduled stream start is not available yet; YouTube Dz8xmnFSQJs: Scheduled stream start is not available yet; YouTube mqe2MK5Flw0: Scheduled stream start is not available yet; YouTube xwF77FCduk4: Scheduled stream start is not available yet; YouTube POSwbb",
-      "links": [
         {
           "label": "Churchill Brothers vs Mohun Bagan Super Giant",
           "url": "https://www.indiansuperleague.com/matchcentre/194666"
