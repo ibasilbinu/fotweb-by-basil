@@ -3,6 +3,18 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2027-01-02T19:02:02.251008+00:00",
+      "kind": "lineup-late",
+      "outcome": "partial",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 31 errors. YouTube q31odCjdzVo: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 68BKuJP5UNg: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube SxeRmJxI30c: Public metada",
+      "links": [
+        {
+          "label": "Official ISL YouTube Live listing",
+          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
+        }
+      ]
+    },
+    {
       "checkedAt": "2027-01-02T17:17:54.560677+00:00",
       "kind": "lineup-early",
       "outcome": "partial",
@@ -7088,26 +7100,6 @@
         {
           "label": "Inter Kashi vs Churchill Brothers",
           "url": "https://www.indiansuperleague.com/matchcentre/194668"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-27T12:18:50.927483+00:00",
-      "kind": "hourly",
-      "outcome": "partial",
-      "summary": "1 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 34 errors. YouTube 76Xm55SAFj4: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube WCpIrGN_dxs: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube KDvN0-x_IeM: Public metada",
-      "links": [
-        {
-          "label": "Official ISL fixture discovery",
-          "url": "https://www.indiansuperleague.com/schedule-fixtures"
-        },
-        {
-          "label": "NorthEast United FC vs Sporting Club Delhi",
-          "url": "https://www.indiansuperleague.com/matchcentre/194667"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
     }
