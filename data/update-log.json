@@ -3,6 +3,13 @@
   "season": "2026-27",
   "checks": [
     {
+      "checkedAt": "2027-01-02T21:16:24.731636+00:00",
+      "kind": "match-retry",
+      "outcome": "no-change",
+      "summary": "0 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 0 errors.",
+      "links": []
+    },
+    {
       "checkedAt": "2027-01-02T20:42:40.055441+00:00",
       "kind": "post-match-late",
       "outcome": "no-change",
@@ -7066,22 +7073,6 @@
         {
           "label": "Inter Kashi vs Churchill Brothers",
           "url": "https://www.indiansuperleague.com/matchcentre/194668"
-        }
-      ]
-    },
-    {
-      "checkedAt": "2026-11-27T22:15:39.181421+00:00",
-      "kind": "lineup-late",
-      "outcome": "partial",
-      "summary": "1 match centres checked; updates: fixtures 0, results 0, lineups 0, streams 0. Phase: later-phases. 0 pending; 35 errors. YouTube POSwbb7cqEE: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube 76Xm55SAFj4: Public metadata: Video identity unavailable or private; alternate metadata missing channel identity; YouTube WCpIrGN_dxs: Public metada",
-      "links": [
-        {
-          "label": "Inter Kashi vs Churchill Brothers",
-          "url": "https://www.indiansuperleague.com/matchcentre/194668"
-        },
-        {
-          "label": "Official ISL YouTube Live listing",
-          "url": "https://www.youtube.com/@IndianSuperLeague/streams"
         }
       ]
     }
